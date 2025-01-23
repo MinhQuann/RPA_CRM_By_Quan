@@ -1,5 +1,5 @@
 *** Variables ***
-${url}            https://lab.connect247.vn/ucrm-ver3/dashboard
+${URL}                  https://lab.connect247.vn/ucrm-ver3/dashboard
 ${BtnLoginOutSide}      //*[@id='root']/div[2]/div/div/div[2]/div/button
 ${EmaiLogin}            id:basic_email
 ${Pwdlogin}             id:basic_pass
