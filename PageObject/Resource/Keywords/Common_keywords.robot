@@ -1,6 +1,25 @@
 *** Settings ***
+Library     RPA.Browser.Selenium
+Library     RPA.Excel.Files
+Library     Collections
+Library     RequestsLibrary
 Library     SeleniumLibrary
 Library     RPA.Browser.Selenium
+Library     String
+Library     Collections
+Library     random
+Library     RPA.Salesforce
+Library     OperatingSystem
+Library     DateTime
+Library     Process
+
+
+*** Variables ***
+${API_URL_CTI}      https://lab.connect247.vn/ucrmapi-cti/cti/call-data
+&{HEADERS_CTI}      Content-Type=application/json
+${API_URL_FIN}      https://lab.connect247.vn/ucrmapi-cti/finesse-integration/handle-response-from-server
+&{HEADERS_FIN}      Content-Type=application/x-www-form-urlencoded
+
 
 *** Keywords ***
 Try Click Element Or Execute JavaScript_Xpath
@@ -19,3 +38,34 @@ Try Click Element Or Execute JavaScript_Xpath
         ...    if (element) { element.click(); }
         ...    ${xpath}
     END
+
+RPACallAPI_Finesse
+    [Arguments]    ${LinkedID}    ${ExtensionID}    ${CallStatus}    ${Direction}    ${PhoneNumber}    ${CallStartTime}    ${CallEndTime}
+    &{PAYLOADRINGING}=    Create Dictionary
+    ...    LinkedID=${LinkedID}
+    ...    CallPhone=${PhoneNumber}
+    ...    CallStartTime=${CallStartTime}
+    ...    CallConnectTime=
+    ...    CallEndTime=${CallEndTime}
+    ...    CallStatus=${CallStatus}
+    ...    Username=${ExtensionID}    
+    ...    ExtentionID=${ExtensionID}    
+    ...    InOutCall=${Direction}
+    ${start_time}=    Get Time    epoch
+    Create Session    api_session    ${API_URL_FIN}    headers=&{HEADERS_FIN}
+    ${response}=    Post Request    api_session    ${API_URL_FIN}    data=&{PAYLOADRINGING}
+    ${end_time}=    Get Time    epoch
+    ${elapsed_time2}=    Subtract Time From Date    ${end_time}    ${start_time}    result_format=%S.%f
+    Log To Console    Response: ${response} | Time taken: ${elapsed_time2} seconds
+
+Random_number
+    [Arguments]    ${min}    ${max}
+    ${random_number}=    Evaluate    random.randint(${min}, ${max})
+    RETURN    ${random_number}
+
+Generate_Phone
+    ${prefix}=    Set Variable    090
+    ${phone_number}=    Random_number    10000000    99999999
+    ${phone}=    Set Variable    ${prefix}${phone_number}
+    RETURN    ${phone}
+    Log To Console    message: ${phone}
