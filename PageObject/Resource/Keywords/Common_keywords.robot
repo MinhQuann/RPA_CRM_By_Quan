@@ -69,3 +69,5 @@ Generate_Phone
     ${phone}=    Set Variable    ${prefix}${phone_number}
     RETURN    ${phone}
     Log To Console    message: ${phone}
+
+

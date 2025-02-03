@@ -1,0 +1,7 @@
+datasources:f851a760dcfbe093f5bb54cf25218e524884cc23
+commandlineoptions:65f95c924ba97541f47949701c4e3c51192a5b43
+suitesfrom:no-suites-from-option
+file:f868110ca8bae6e0d7d40b0f232eed6c0c2a1f66
+--test LoginPageAction.Login With Valid Credentials
+--test LoginPageAction.Login With Invalid Credentials
+--test LoginPageAction.Create New User

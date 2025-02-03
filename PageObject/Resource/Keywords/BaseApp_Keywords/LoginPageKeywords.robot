@@ -1,8 +1,8 @@
 *** Settings ***
 Library     SeleniumLibrary
 Library     RPA.Browser.Selenium
-Resource    ../Locators/LoginPageLocators.robot
-Resource    ../Keywords/Common_keywords.robot
+Resource    ../../../Resource/Locators/BaseApp_Locators/LoginPageLocators.robot
+Resource    ../../Keywords/Common_keywords.robot
 
 
 *** Keywords ***
@@ -31,7 +31,6 @@ Verify Unsuccessful Login
     RPA.Browser.Selenium.Capture Page Screenshot
 
 Create New User
-    RPA.Browser.Selenium.Go To    ${URLSettingsUsers}
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${btnAddUser}    timeout=30s
     Try Click Element Or Execute JavaScript_Xpath    ${btnAddUser}
     RPA.Browser.Selenium.Capture Page Screenshot
