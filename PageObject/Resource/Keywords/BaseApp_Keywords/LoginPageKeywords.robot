@@ -32,5 +32,5 @@ Verify Unsuccessful Login
 
 Create New User
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${btnAddUser}    timeout=30s
-    Try Click Element Or Execute JavaScript_Xpath    ${btnAddUser}
+    RPA.Browser.Selenium.Click Element    ${btnAddUser}
     RPA.Browser.Selenium.Capture Page Screenshot

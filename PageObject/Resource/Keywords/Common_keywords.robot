@@ -12,6 +12,7 @@ Library     RPA.Salesforce
 Library     OperatingSystem
 Library     DateTime
 Library     Process
+Resource    ../../Data/Data_test.robot
 
 
 *** Variables ***
@@ -38,9 +39,27 @@ Try Click Element Or Execute JavaScript_Xpath
         ...    if (element) { element.click(); }
         ...    ${xpath}
     END
-
+Try Clear Element Or Excute JavaScript_Xpath
+    [Arguments]    ${xpath}
+    TRY
+        ${element}=    RPA.Browser.Selenium.Get WebElement    ${xpath}
+        RPA.Browser.Selenium.Clear Element Text    ${xpath}
+    EXCEPT    ElementNotInteractableException
+        Log To Console    Failed to clear element with xpath: ${xpath}, using JavaScript instead.
+        RPA.Browser.Selenium.Execute Javascript
+        ...    var element = document.evaluate(arguments[0], document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue;
+        ...    if (element) { element.value = ''; }
+        ...    ${xpath}
+    END
 RPACallAPI_Finesse
-    [Arguments]    ${LinkedID}    ${ExtensionID}    ${CallStatus}    ${Direction}    ${PhoneNumber}    ${CallStartTime}    ${CallEndTime}
+    [Arguments]
+    ...    ${LinkedID}
+    ...    ${ExtensionID}
+    ...    ${CallStatus}
+    ...    ${Direction}
+    ...    ${PhoneNumber}
+    ...    ${CallStartTime}
+    ...    ${CallEndTime}
     &{PAYLOADRINGING}=    Create Dictionary
     ...    LinkedID=${LinkedID}
     ...    CallPhone=${PhoneNumber}
@@ -48,8 +67,8 @@ RPACallAPI_Finesse
     ...    CallConnectTime=
     ...    CallEndTime=${CallEndTime}
     ...    CallStatus=${CallStatus}
-    ...    Username=${ExtensionID}    
-    ...    ExtentionID=${ExtensionID}    
+    ...    Username=${ExtensionID}
+    ...    ExtentionID=${ExtensionID}
     ...    InOutCall=${Direction}
     ${start_time}=    Get Time    epoch
     Create Session    api_session    ${API_URL_FIN}    headers=&{HEADERS_FIN}
@@ -70,4 +89,14 @@ Generate_Phone
     RETURN    ${phone}
     Log To Console    message: ${phone}
 
+Generate_Random_Email
+    ${EmailName}=    Evaluate    random.choice(${EmailName})
+    ${EmailNameMiddle}=    Evaluate    random.choice(${EmailNameMiddle})
+    ${Email_Domanins}=    Evaluate    random.choice(${Email_Domanins})
+    ${full_email}=    Set Variable    ${EmailName}${EmailNameMiddle}${Email_Domanins}
+    RETURN    ${full_email}
 
+Generate_Random_Gender
+    ${Gender}=    Evaluate    random.choice(${Gender})
+    ${Gender_}=    Set Variable    ${Gender}
+    RETURN    ${Gender_}
