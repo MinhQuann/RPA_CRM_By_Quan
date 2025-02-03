@@ -1,7 +1,7 @@
 *** Settings ***
-Resource    ../Resource/Keywords/BaseApp_Keywords/LoginPageKeywords.robot
-Resource    ../Resource/Locators/BaseApp_Locators/LoginPageLocators.robot
-Resource    ../Data/Data.robot
+Resource    ../../Resource/Keywords/BaseApp_Keywords/LoginPageKeywords.robot
+Resource    ../../Resource/Locators/BaseApp_Locators/LoginPageLocators.robot
+Resource    ../../Data/Data.robot
 
 
 *** Test Cases ***
