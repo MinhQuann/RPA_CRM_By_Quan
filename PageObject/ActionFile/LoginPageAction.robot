@@ -21,5 +21,4 @@ Create New User
     Open Login CRM    ${URL}
     Login With Credentials    ${email}    ${pwd}
     Click Login Button
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Logo_CRM}    timeout=10s
     Create New User

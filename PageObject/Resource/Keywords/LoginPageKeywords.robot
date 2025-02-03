@@ -48,6 +48,6 @@ Try Click Element Or Execute JavaScript_Xpath
 
 Create New User
     RPA.Browser.Selenium.Go To    ${URLSettingsUsers}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${btnAddUser}    timeout=30s
     Try Click Element Or Execute JavaScript_Xpath    ${btnAddUser}
     RPA.Browser.Selenium.Capture Page Screenshot
-
