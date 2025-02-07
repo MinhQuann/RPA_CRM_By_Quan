@@ -16,7 +16,7 @@ Add Config Finesse
     Sleep    5s
     RPA.Browser.Selenium.Click Element    ${MappingUser}
 
-    Open Workbook    D:/RPA-CRM/ucrm-testing/PageObject/Data/DataUserEx.xlsx
+    Open Workbook    D:/RPA-CRM/PageObject/Data/DataUserEx2.xlsx
     ${rows}=    Read Worksheet As Table    header=True    name=Trang tính1
     FOR    ${row}    IN    @{rows}
         ${tên}=    Get From Dictionary    ${row}    tên
@@ -24,7 +24,7 @@ Add Config Finesse
         ${email}=    Get From Dictionary    ${row}    email
         RPA.Browser.Selenium.Wait Until Element Is Visible    ${UserName}    timeout=30s
         Sleep    5s
-        RPA.Browser.Selenium.Input Text    ${UserName}    ${họ} ${tên}
+        RPA.Browser.Selenium.Input Text    ${UserName}    ${họ}
         RPA.Browser.Selenium.Click Element    ${UserName}
         RPA.Browser.Selenium.Press Keys    ${UserName}    ENTER
         RPA.Browser.Selenium.Input Text    ${AgentName}    ${họ}

@@ -1,50 +1,25 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
-Test9                                                                 Login Success with extension: user107@yopmail.com
-Phone= 09043254859
-LinkedID= 565253452
-Extension= 107
-Response: <Response [200]> | Time taken: 13.000000 seconds
-Th?i gian xu?t hi?n tab: 20.347568035125732 giây | Extension: 107 | S? ?T: 09043254859
-Response: <Response [200]> | Time taken: 07.000000 seconds
-message: 33
-Response: <Response [200]> | Time taken: 12.000000 seconds
-Phone= 09054441484
-LinkedID= 884270333
-Extension= 107
-Response: <Response [200]> | Time taken: 41.000000 seconds
-Th?i gian xu?t hi?n tab: 20.24831247329712 giây | Extension: 107 | S? ?T: 09054441484
-Response: <Response [200]> | Time taken: 02.000000 seconds
-message: 60
-Response: <Response [200]> | Time taken: 02.000000 seconds
-Phone= 09075843249
-LinkedID= 421453291
-Extension= 107
-Response: <Response [200]> | Time taken: 04.000000 seconds
-Th?i gian xu?t hi?n tab: 0.053833961486816406 giây | Extension: 107 | S? ?T: 09075843249
-Response: <Response [200]> | Time taken: 02.000000 seconds
-message: 23
-Response: <Response [200]> | Time taken: 02.000000 seconds
-Phone= 09088984288
-LinkedID= 748993728
-Extension= 107
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Th?i gian xu?t hi?n tab: 0.040889739990234375 giây | Extension: 107 | S? ?T: 09088984288
-Response: <Response [200]> | Time taken: 02.000000 seconds
-message: 24
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Phone= 09017615421
-LinkedID= 994785081
-Extension= 107
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 0.03390693664550781 giây | Extension: 107 | S? ?T: 09017615421
-Response: <Response [200]> | Time taken: 01.000000 seconds
-message: 46
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09074760569
-LinkedID= 463939317
-Extension= 107
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 0.028923749923706055 giây | Extension: 107 | S? ?T: 09074760569
-Response: <Response [200]> | Time taken: 00.000000 seconds
+Test 49                                                                 
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:154
+    T:  Test 49    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:155
+      How Many User Login And Call API    48    ${CallCurrent}
+      |  ${CallCurrent} = 30 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:76
+      Open Headless Chrome Browser    ${urlCTI}
+      |  ${urlCTI} = https://lab.connect247.vn/ucrm-cti/call-center (str)
+______________________________________________________________________________
+| FAIL |
+BrowserNotFoundError: Failed to start a browser:
+- Chrome: [WinError 5] Access is denied: 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver.exe'
+------------------------------------------------------------------------------
+CallCenter Action                                                     | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  D:\RPA-CRM\pabot_results\8\output.xml
