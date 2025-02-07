@@ -1,0 +1,26 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test 39                                                               Login Success with extension: user137@yopmail.com
+Phone= 09097358560
+LinkedID= 577840593
+Extension= 137
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 3.3954665660858154 giây | Extension: 137 | S? ?T: 09097358560
+Response: <Response [200]> | Time taken: 02.000000 seconds
+message: 31
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09070862294
+LinkedID= 113837161
+Extension= 137
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.08277606964111328 giây | Extension: 137 | S? ?T: 09070862294
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 41
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09026990994
+LinkedID= 416032324
+Extension= 137
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03988790512084961 giây | Extension: 137 | S? ?T: 09026990994
+Response: <Response [200]> | Time taken: 00.000000 seconds

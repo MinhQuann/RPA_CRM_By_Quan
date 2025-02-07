@@ -8,22 +8,20 @@ Library     RPA.Browser.Selenium
 Library     random
 Library     Collections
 Library     BuiltIn
-
-
-*** Tasks ***
-RPACallAPI_Finesse
-    ${CallStartTime}=    Get Current Time_CRM
-    ${sleep_time}=    Random_number    5    60
-    Log To Console    message: ${CallStartTime}
-    RPACallAPI_Finesse    10001113232424    99    RINGING    0    0906453332    ${CallStartTime}    ${CallEndTime}
-    Sleep    ${sleep_time}s
-    Log To Console    message: ${sleep_time}
-    RPACallAPI_Finesse    10001113232424    99    ANSWER    0    0906453332    ${CallStartTime}    ${CallEndTime}
-    Sleep    60s
-    Log To Console    message: ${sleep_time}
-    ${CallEndTime}=    Get Current Time_CRM
-    Log To Console    message: ${CallEndTime}
-    RPACallAPI_Finesse    10001113232424    99    SUCCESS    0    0906453332    ${CallStartTime}    ${CallEndTime}
+# *** Tasks ***
+# RPACallAPI_Finesse
+#    ${CallStartTime}=    Get Current Time_CRM
+#    ${sleep_time}=    Random_number    5    60
+#    Log To Console    message: ${CallStartTime}
+#    RPACallAPI_Finesse    100011132324245    99    RINGING    0    0906453332    ${CallStartTime}    ${CallEndTime}
+#    Sleep    ${sleep_time}s
+#    Log To Console    message: ${sleep_time}
+#    RPACallAPI_Finesse    100011132324245    99    ANSWER    0    0906453332    ${CallStartTime}    ${CallEndTime}
+#    Sleep    60s
+#    Log To Console    message: ${sleep_time}
+#    ${CallEndTime}=    Get Current Time_CRM
+#    Log To Console    message: ${CallEndTime}
+#    RPACallAPI_Finesse    100011132324245    99    SUCCESS    0    0906453332    ${CallStartTime}    ${CallEndTime}
 
 
 *** Keywords ***
@@ -35,10 +33,11 @@ How many calls currently and how long does the Popup tab display
         ${RANDOMPHONE}=    Generate_Phone
         ${CallStartTime}=    Get Current Time_CRM
         ${CallEndTime}=    Get Current Time_CRM
+        ${sleep_time}=    Random_number    5    60
         Log To Console    Phone= ${RANDOMPHONE}
         Log To Console    LinkedID= ${LINKEDID RANDOM}
         Log To Console    Extension= ${extension}
-        Sleep    90s
+        Sleep    5s
         RPACallAPI_Finesse
         ...    ${LINKEDID RANDOM}
         ...    ${extension}
@@ -47,7 +46,6 @@ How many calls currently and how long does the Popup tab display
         ...    ${RANDOMPHONE}
         ...    ${CallStartTime}
         ...    ${CallEndTime}
-        Sleep    3s
         Wait For Element To Appear Tab    ${ELEMENT_CLASS}    ${extension}    ${RANDOMPHONE}
         # Wait For Element To Appear Component Contact    ${Component_Contact}
         Sleep    3s
@@ -59,7 +57,9 @@ How many calls currently and how long does the Popup tab display
         ...    ${RANDOMPHONE}
         ...    ${CallStartTime}
         ...    ${CallEndTime}
-        Sleep    60s
+        Sleep    ${sleep_time}s
+        Log To Console    message: ${sleep_time}
+        ${CallEndTime2}=    Get Current Time_CRM
         RPACallAPI_Finesse
         ...    ${LINKEDID RANDOM}
         ...    ${extension}
@@ -67,7 +67,7 @@ How many calls currently and how long does the Popup tab display
         ...    0
         ...    ${RANDOMPHONE}
         ...    ${CallStartTime}
-        ...    ${CallEndTime}
+        ...    ${CallEndTime2}
     END
 
 How Many User Login And Call API
