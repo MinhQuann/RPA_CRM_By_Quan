@@ -1,7 +1,7 @@
 *** Settings ***
 Library     SeleniumLibrary
 Library     RPA.Browser.Selenium
-Resource    ../../../Resource/Locators/BaseApp_Locators/LoginPageLocators.robot
+Resource    ../../../../PageObject/Resource/Locators/BaseApp_Locators/LoginPage_Locators.robot
 Resource    ../../Keywords/Common_keywords.robot
 
 
@@ -30,7 +30,4 @@ Verify Unsuccessful Login
     RPA.Browser.Selenium.Page Should Contain Element    ${Noti_Fail}
     RPA.Browser.Selenium.Capture Page Screenshot
 
-Create New User
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${btnAddUser}    timeout=30s
-    RPA.Browser.Selenium.Click Element    ${btnAddUser}
-    RPA.Browser.Selenium.Capture Page Screenshot
+

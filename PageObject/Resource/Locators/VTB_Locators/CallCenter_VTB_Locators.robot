@@ -45,6 +45,4 @@ ${btnSearchloc}         id:ucrm_listOfContact_ucrmSearchBtn
 ${btnSearch}            xpath=//button[span[text()='Search']]
 ${Search}               id:ucrm-multiDetail-search
 
-# Call Center
-${ELEMENT_CLASS}        //div[contains(@class, 'ant-tabs-tab-active')]
-${Component_Contact}    //div[@class='title' and text()='Thông tin khách hàng - Popup Call']
+

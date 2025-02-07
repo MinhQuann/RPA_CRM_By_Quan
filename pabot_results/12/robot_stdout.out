@@ -1,0 +1,42 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test13                                                                Login Success with extension: user1926@email.com
+Phone= 09055123566
+LinkedID= 940271354
+Extension= 1926
+  
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:46
+    T:  Test13    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:47
+      How Many User Login And Call API    12    ${CallCurrent}
+      |  ${CallCurrent} = 10 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:52
+      How many calls currently and how long does the Popup tab display    ${extension}    ${callcurrent}
+      |  ${extension} = 1926 (str)
+      |  ${callcurrent} = 10 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:17
+      ${i} IN RANGE [ ${CallConCurent} ]    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:17
+      ${i} = 0    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:26
+      RPACallAPI_Finesse    ${LINKEDID RANDOM}    ${extension}    RINGING    0    ${RANDOMPHONE}    ${CallStartTime}
+      |  ${LINKEDID RANDOM} = 940271354 (int)
+      |  ${extension} = 1926 (str)
+      |  ${RANDOMPHONE} = 09055123566 (str)
+      |  ${CallStartTime} = 1738748457.5966263 (float)
+______________________________________________________________________________
+| FAIL |
+Keyword 'Common_keywords.RPACallAPI_Finesse' expected 5 arguments, got 6.
+------------------------------------------------------------------------------
+CallCenter Action                                                     | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  D:\RPA-CRM\ucrm-testing\pabot_results\12\output.xml

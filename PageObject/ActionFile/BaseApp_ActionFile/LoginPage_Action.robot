@@ -1,6 +1,6 @@
 *** Settings ***
-Resource    ../../Resource/Keywords/BaseApp_Keywords/LoginPageKeywords.robot
-Resource    ../../Resource/Locators/BaseApp_Locators/LoginPageLocators.robot
+Resource    ../../Resource/Keywords/BaseApp_Keywords/LoginPage_Keywords.robot
+Resource    ../../Resource/Locators/BaseApp_Locators/LoginPage_Locators.robot
 Resource    ../../Data/Data.robot
 
 
@@ -22,3 +22,5 @@ Create New User
     Login With Credentials    ${email}    ${pwd}
     Click Login Button
     Create New User
+
+

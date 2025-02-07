@@ -1,0 +1,10 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test6                                                                 | FAIL |
+Element '//div[@class='ant-empty-description']/p[text()='Hi?n ch?a có cu?c g?i']' not visible after 30 seconds.
+------------------------------------------------------------------------------
+CallCenter Action                                                     | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  D:\RPA-CRM\ucrm-testing\pabot_results\5\output.xml
