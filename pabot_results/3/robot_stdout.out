@@ -1,10 +1,42 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
-Test4                                                                 | FAIL |
-Element '//div[@class='ant-empty-description']/p[text()='Hi?n ch?a có cu?c g?i']' not visible after 30 seconds.
-------------------------------------------------------------------------------
-CallCenter Action                                                     | FAIL |
-1 test, 0 passed, 1 failed
-==============================================================================
-Output:  D:\RPA-CRM\ucrm-testing\pabot_results\3\output.xml
+Test4                                                                 Login Success with extension: user102@yopmail.com
+Phone= 09096399232
+LinkedID= 956264163
+Extension= 102
+Response: <Response [200]> | Time taken: 32.000000 seconds
+Th?i gian xu?t hi?n tab: 20.273277759552002 giây | Extension: 102 | S? ?T: 09096399232
+Response: <Response [200]> | Time taken: 27.000000 seconds
+message: 20
+Response: <Response [200]> | Time taken: 08.000000 seconds
+Phone= 09097191175
+LinkedID= 296906312
+Extension= 102
+Response: <Response [200]> | Time taken: 18.000000 seconds
+Th?i gian xu?t hi?n tab: 20.253882884979248 giây | Extension: 102 | S? ?T: 09097191175
+Response: <Response [200]> | Time taken: 31.000000 seconds
+message: 30
+Response: <Response [200]> | Time taken: 06.000000 seconds
+Phone= 09044607975
+LinkedID= 285070006
+Extension= 102
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Th?i gian xu?t hi?n tab: 20.248667001724243 giây | Extension: 102 | S? ?T: 09044607975
+Response: <Response [200]> | Time taken: 02.000000 seconds
+message: 26
+Response: <Response [200]> | Time taken: 05.000000 seconds
+Phone= 09062921320
+LinkedID= 601501528
+Extension= 102
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 20.189552545547485 giây | Extension: 102 | S? ?T: 09062921320
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 20
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09062979468
+LinkedID= 876771347
+Extension= 102
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 20.12356185913086 giây | Extension: 102 | S? ?T: 09062979468
+Response: <Response [200]> | Time taken: 00.000000 seconds
