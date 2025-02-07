@@ -1,7 +1,24 @@
-datasources:f851a760dcfbe093f5bb54cf25218e524884cc23
+datasources:13b78fdb84c49fca366fb166359b5445e83ecdac
 commandlineoptions:65f95c924ba97541f47949701c4e3c51192a5b43
 suitesfrom:no-suites-from-option
-file:f868110ca8bae6e0d7d40b0f232eed6c0c2a1f66
---test LoginPageAction.Login With Valid Credentials
---test LoginPageAction.Login With Invalid Credentials
---test LoginPageAction.Create New User
+file:c0f746455512b7c28e0bbfee777b5c035bbf834b
+--test CallCenter Action.Tes1
+--test CallCenter Action.Test2
+--test CallCenter Action.Test3
+--test CallCenter Action.Test4
+--test CallCenter Action.Test5
+--test CallCenter Action.Test6
+--test CallCenter Action.Test7
+--test CallCenter Action.Test8
+--test CallCenter Action.Test9
+--test CallCenter Action.Test10
+--test CallCenter Action.Test11
+--test CallCenter Action.Test12
+--test CallCenter Action.Test13
+--test CallCenter Action.Test14
+--test CallCenter Action.Test15
+--test CallCenter Action.Test16
+--test CallCenter Action.Test17
+--test CallCenter Action.Test18
+--test CallCenter Action.Test19
+--test CallCenter Action.Test20

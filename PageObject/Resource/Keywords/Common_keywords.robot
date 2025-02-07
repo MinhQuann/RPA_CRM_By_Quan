@@ -39,6 +39,21 @@ Try Click Element Or Execute JavaScript_Xpath
         ...    if (element) { element.click(); }
         ...    ${xpath}
     END
+
+Try Input Text Or Execute JavaScript_Xpath
+    [Arguments]    ${xpath}    ${text}
+    TRY
+        ${element}=    RPA.Browser.Selenium.Get WebElement    ${xpath}
+        RPA.Browser.Selenium.Input Text    ${xpath}    ${text}
+    EXCEPT    ElementNotInteractableException
+        Log To Console    Failed to input text with xpath: ${xpath}, using JavaScript instead.
+        RPA.Browser.Selenium.Execute Javascript
+        ...    var element = document.evaluate(arguments[0], document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue;
+        ...    if (element) { element.value = arguments[1]; }
+        ...    ${xpath}
+        ...    ${text}
+    END
+
 Try Clear Element Or Excute JavaScript_Xpath
     [Arguments]    ${xpath}
     TRY
@@ -51,6 +66,7 @@ Try Clear Element Or Excute JavaScript_Xpath
         ...    if (element) { element.value = ''; }
         ...    ${xpath}
     END
+
 RPACallAPI_Finesse
     [Arguments]
     ...    ${LinkedID}
@@ -59,19 +75,23 @@ RPACallAPI_Finesse
     ...    ${Direction}
     ...    ${PhoneNumber}
     ...    ${CallStartTime}
-    ...    ${CallEndTime}
+    ...    ${EndTime}
     &{PAYLOADRINGING}=    Create Dictionary
     ...    LinkedID=${LinkedID}
     ...    CallPhone=${PhoneNumber}
-    ...    CallStartTime=${CallStartTime}
     ...    CallConnectTime=
-    ...    CallEndTime=${CallEndTime}
     ...    CallStatus=${CallStatus}
     ...    Username=${ExtensionID}
     ...    ExtentionID=${ExtensionID}
     ...    InOutCall=${Direction}
+    IF    '${CallStatus}' == 'RINGING'
+        Set To Dictionary    ${PAYLOADRINGING}    CallStartTime=${CallStartTime}
+    END
     ${start_time}=    Get Time    epoch
-    Create Session    api_session    ${API_URL_FIN}    headers=&{HEADERS_FIN}
+    IF    '${CallStatus}' == 'SUCCESS'
+        Set To Dictionary    ${PAYLOADRINGING}    CallEndTime=${EndTime}
+    END
+    Create Session    api_session    ${API_URL_FIN}    headers=&{HEADERS_FIN}    verify=False
     ${response}=    Post Request    api_session    ${API_URL_FIN}    data=&{PAYLOADRINGING}
     ${end_time}=    Get Time    epoch
     ${elapsed_time2}=    Subtract Time From Date    ${end_time}    ${start_time}    result_format=%S.%f
@@ -100,3 +120,8 @@ Generate_Random_Gender
     ${Gender}=    Evaluate    random.choice(${Gender})
     ${Gender_}=    Set Variable    ${Gender}
     RETURN    ${Gender_}
+
+
+Get Current Time_CRM
+    ${current_time}=    Get Current Date    result_format=%d/%m/%Y, %H:%M:%S
+    RETURN    ${current_time}

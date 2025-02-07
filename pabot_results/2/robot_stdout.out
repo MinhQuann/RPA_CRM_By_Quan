@@ -1,10 +1,42 @@
 ==============================================================================
-LoginPageAction                                                               
+CallCenter Action                                                             
 ==============================================================================
-Create New User                                                       Successfully clicked element with xpath: (//button[@type='button'])[2].
-| PASS |
+Test3                                                                 Login Success with extension: user1911@email.com
+Phone= 09063597409
+LinkedID= 360991373
+Extension= 1911
+  
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:16
+    T:  Test3    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:17
+      How Many User Login And Call API    2    ${CallCurrent}
+      |  ${CallCurrent} = 10 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:52
+      How many calls currently and how long does the Popup tab display    ${extension}    ${callcurrent}
+      |  ${extension} = 1911 (str)
+      |  ${callcurrent} = 10 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:17
+      ${i} IN RANGE [ ${CallConCurent} ]    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:17
+      ${i} = 0    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:26
+      RPACallAPI_Finesse    ${LINKEDID RANDOM}    ${extension}    RINGING    0    ${RANDOMPHONE}    ${CallStartTime}
+      |  ${LINKEDID RANDOM} = 360991373 (int)
+      |  ${extension} = 1911 (str)
+      |  ${RANDOMPHONE} = 09063597409 (str)
+      |  ${CallStartTime} = 1738748504.511251 (float)
+______________________________________________________________________________
+| FAIL |
+Keyword 'Common_keywords.RPACallAPI_Finesse' expected 5 arguments, got 6.
 ------------------------------------------------------------------------------
-LoginPageAction                                                       | PASS |
-1 test, 1 passed, 0 failed
+CallCenter Action                                                     | FAIL |
+1 test, 0 passed, 1 failed
 ==============================================================================
-Output:  D:\RPA-CRM\pabot_results\2\output.xml
+Output:  D:\RPA-CRM\ucrm-testing\pabot_results\2\output.xml

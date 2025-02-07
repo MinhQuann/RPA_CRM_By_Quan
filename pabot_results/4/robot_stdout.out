@@ -1,0 +1,24 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test5                                                                   
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:22
+    T:  Test5    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:23
+      How Many User Login And Call API    4    ${CallCurrent}
+      |  ${CallCurrent} = 10 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:40
+      Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=10s
+      |  ${BtnLoginOutSide} = //*[@id='root']/div[2]/div/div/div[2]/div/button (str)
+______________________________________________________________________________
+| FAIL |
+Element '//*[@id='root']/div[2]/div/div/div[2]/div/button' not visible after 10 seconds.
+------------------------------------------------------------------------------
+CallCenter Action                                                     | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  D:\RPA-CRM\ucrm-testing\pabot_results\4\output.xml
