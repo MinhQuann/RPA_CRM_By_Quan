@@ -1,4 +1,29 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
+<<<<<<< HEAD
 Test9                                                                 
+=======
+Test 49                                                                 
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:154
+    T:  Test 49    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:155
+      How Many User Login And Call API    48    ${CallCurrent}
+      |  ${CallCurrent} = 30 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:76
+      Open Headless Chrome Browser    ${urlCTI}
+      |  ${urlCTI} = https://lab.connect247.vn/ucrm-cti/call-center (str)
+______________________________________________________________________________
+| FAIL |
+BrowserNotFoundError: Failed to start a browser:
+- Chrome: [WinError 5] Access is denied: 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver.exe'
+------------------------------------------------------------------------------
+CallCenter Action                                                     | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  D:\RPA-CRM\pabot_results\8\output.xml
+>>>>>>> 5ab9caba76795979189581f95b299faaabc6d669

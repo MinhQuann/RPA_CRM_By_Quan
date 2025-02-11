@@ -9,7 +9,6 @@ Library     SeleniumLibrary
 *** Variables ***
 # TicketHistory VTB
 ${+}                    id:ucrm_ticketlist_addrecord
-${link}                 ${EMPTY}
 ${NgônNgữ}              //*[@id="basic"]/div[2]/div[2]/div/div[3]/div/div/div[2]/div/div/div/div
 ${PhânLoạiKH}           id:basic_fld_phan_loai_kh_new_01
 ${Level1}               id:basic_fld_1_spdv_01
@@ -33,16 +32,16 @@ ${FieldOtherPhone2}     fld_contact_other_phone2_00000001_form_interaction
 ${SaveContact}          //*[@id="basic"]/div[4]/button[1]
 
 # Multi Detail Contact
-${NewCustomerTab}       id:ucrm_callcenter_0
 ${NewCustomerName}      (//*[@id="ucrm_multiDetails_0"]/div)[1]
 ${PhoneNumber}          (//*[@id="ucrm_multiDetails_0"]/div)[4]
 ${Email}                (//*[@id="ucrm_multiDetails_2"]/div)[1]
+${btnSearch}            xpath=//button[span[text()='Search']]
+${NewCustomerTab}       id:ucrm_callcenter_0
+${EditRecordBtn}        //*[@id="ucrm_multiDetails_EDITRECORD"]
 ${Settings}             id:ucrm_multiDetail_setting
 ${EditRecord}           id:ucrm_multiDetails_EDITRECORD
-${EditRecordBtn}        //*[@id="ucrm_multiDetails_EDITRECORD"]
 ${btnSearchMulti}       id:ucrm_multiDetail_searchBtn
 ${btnSearchloc}         id:ucrm_listOfContact_ucrmSearchBtn
-${btnSearch}            xpath=//button[span[text()='Search']]
 ${Search}               id:ucrm-multiDetail-search
 
 

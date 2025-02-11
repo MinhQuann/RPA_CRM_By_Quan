@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 2025-02-07 15:17:31,714 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
+=======
+2025-02-07 15:17:23,095 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
+>>>>>>> 5ab9caba76795979189581f95b299faaabc6d669
