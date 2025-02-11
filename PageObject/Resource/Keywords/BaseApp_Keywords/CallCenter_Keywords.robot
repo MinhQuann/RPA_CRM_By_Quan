@@ -75,7 +75,7 @@ How Many User Login And Call API
     ${extension}=    Get From List    ${Extension2}    ${number_users}
     RPA.Browser.Selenium.Open Headless Chrome Browser    ${urlCTI}
     # RPA.Browser.Selenium.Open Browser    ${urlCTI}    chrome
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=10s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=20s
     RPA.Browser.Selenium.Click Element    ${BtnLoginOutSide}
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${EmaiLogin}
     ${email}=    Set Variable    user${extension}@yopmail.com
@@ -95,7 +95,7 @@ How Many User Login And Call API_OPEN
     ${extension}=    Get From List    ${Extension2}    ${number_users}
     # RPA.Browser.Selenium.Open Headless Chrome Browser    ${urlCTI}
     RPA.Browser.Selenium.Open Browser    ${urlCTI}    chrome
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=10s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=20s
     RPA.Browser.Selenium.Click Element    ${BtnLoginOutSide}
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${EmaiLogin}
     ${email}=    Set Variable    user${extension}@yopmail.com

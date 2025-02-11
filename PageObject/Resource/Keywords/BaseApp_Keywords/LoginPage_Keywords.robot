@@ -10,6 +10,7 @@ Open Login CRM
     [Arguments]    ${url}
     RPA.Browser.Selenium.Open Browser    ${url}    chrome
     RPA.Browser.Selenium.Maximize Browser Window
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=20s
     RPA.Browser.Selenium.Click Element    ${BtnLoginOutSide}
 
 Login With Credentials
@@ -29,5 +30,3 @@ Verify Unsuccessful Login
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail}
     RPA.Browser.Selenium.Page Should Contain Element    ${Noti_Fail}
     RPA.Browser.Selenium.Capture Page Screenshot
-
-

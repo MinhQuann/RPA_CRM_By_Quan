@@ -87,10 +87,10 @@ RPACallAPI_Finesse
     IF    '${CallStatus}' == 'RINGING'
         Set To Dictionary    ${PAYLOADRINGING}    CallStartTime=${CallStartTime}
     END
-    ${start_time}=    Get Time    epoch
     IF    '${CallStatus}' == 'SUCCESS'
         Set To Dictionary    ${PAYLOADRINGING}    CallEndTime=${EndTime}
     END
+    ${start_time}=    Get Time    epoch
     Create Session    api_session    ${API_URL_FIN}    headers=&{HEADERS_FIN}    verify=False
     ${response}=    Post Request    api_session    ${API_URL_FIN}    data=&{PAYLOADRINGING}
     ${end_time}=    Get Time    epoch
@@ -120,7 +120,6 @@ Generate_Random_Gender
     ${Gender}=    Evaluate    random.choice(${Gender})
     ${Gender_}=    Set Variable    ${Gender}
     RETURN    ${Gender_}
-
 
 Get Current Time_CRM
     ${current_time}=    Get Current Date    result_format=%d/%m/%Y, %H:%M:%S

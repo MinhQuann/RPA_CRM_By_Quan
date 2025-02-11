@@ -2,81 +2,22 @@
 CallCenter Action                                                             
 ==============================================================================
 Tes1                                                                  Login Success with extension: user99@yopmail.com
-Phone= 09055690738
-LinkedID= 550570112
+Phone= 09041969033
+LinkedID= 543756882
 Extension= 99
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 2.1041300296783447 giây | Extension: 99 | S? ?T: 09055690738
-Response: <Response [200]> | Time taken: 00.000000 seconds
-message: 52
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Th?i gian xu?t hi?n tab: 23.05089282989502 giây | Extension: 99 | S? ?T: 09041969033
+Response: <Response [200]> | Time taken: 14.000000 seconds
+message: 18
 Response: <Response [200]> | Time taken: 07.000000 seconds
-Phone= 09030595687
-LinkedID= 712804739
+Phone= 09042243734
+LinkedID= 800788429
 Extension= 99
-Response: <Response [200]> | Time taken: 02.000000 seconds
-Th?i gian xu?t hi?n tab: 0.12765884399414062 giây | Extension: 99 | S? ?T: 09030595687
-Response: <Response [200]> | Time taken: 02.000000 seconds
-message: 31
-Response: <Response [200]> | Time taken: 10.000000 seconds
-Phone= 09066498982
-LinkedID= 914692281
-Extension= 99
-Response: <Response [200]> | Time taken: 13.000000 seconds
-Th?i gian xu?t hi?n tab: 0.16755080223083496 giây | Extension: 99 | S? ?T: 09066498982
-Response: <Response [200]> | Time taken: 20.000000 seconds
-message: 20
-Response: <Response [200]> | Time taken: 35.000000 seconds
-Phone= 09088158979
-LinkedID= 922091685
-Extension= 99
-Response: <Response [200]> | Time taken: 02.000000 seconds
-Th?i gian xu?t hi?n tab: 0.07280373573303223 giây | Extension: 99 | S? ?T: 09088158979
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Th?i gian xu?t hi?n tab: 20.25447964668274 giây | Extension: 99 | S? ?T: 09042243734
 Response: <Response [200]> | Time taken: 05.000000 seconds
-message: 26
-Response: <Response [200]> | Time taken: 07.000000 seconds
-Phone= 09034179770
-LinkedID= 938720654
-Extension= 99
-Response: <Response [200]> | Time taken: 56.000000 seconds
-Th?i gian xu?t hi?n tab: 1.1378803253173828 giây | Extension: 99 | S? ?T: 09034179770
+message: 21
 Response: <Response [200]> | Time taken: 02.000000 seconds
-message: 49
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Phone= 09039044124
-LinkedID= 490235444
+Phone= 09063029309
+LinkedID= 797104838
 Extension= 99
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Th?i gian xu?t hi?n tab: 0.042848825454711914 giây | Extension: 99 | S? ?T: 09039044124
-Response: <Response [200]> | Time taken: 01.000000 seconds
-message: 22
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Phone= 09099136143
-LinkedID= 116452973
-Extension= 99
-Response: <Response [200]> | Time taken: 02.000000 seconds
-Th?i gian xu?t hi?n tab: 0.17852330207824707 giây | Extension: 99 | S? ?T: 09099136143
-Response: <Response [200]> | Time taken: 02.000000 seconds
-message: 27
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09065594589
-LinkedID= 112475210
-Extension= 99
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Th?i gian xu?t hi?n tab: 0.1436173915863037 giây | Extension: 99 | S? ?T: 09065594589
-Response: <Response [200]> | Time taken: 00.000000 seconds
-message: 13
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09018571874
-LinkedID= 701675818
-Extension= 99
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 0.03490734100341797 giây | Extension: 99 | S? ?T: 09018571874
-Response: <Response [200]> | Time taken: 00.000000 seconds
-message: 20
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09029886938
-LinkedID= 663597430
-Extension= 99
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Th?i gian xu?t hi?n tab: 0.0488739013671875 giây | Extension: 99 | S? ?T: 09029886938
-Response: <Response [200]> | Time taken: 00.000000 seconds

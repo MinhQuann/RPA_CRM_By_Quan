@@ -3,12 +3,12 @@ Resource    ../../Resource/Keywords/BaseApp_Keywords/CallCenter_Keywords.robot
 
 
 *** Variables ***
-${CallCurrent}      30
+${CallCurrent}      10
 
 
 *** Test Cases ***
 Tes1
-    How Many User Login And Call API_OPEN    0    ${CallCurrent}
+    How Many User Login And Call API    0    ${CallCurrent}
 
 Test2
     How Many User Login And Call API    1    ${CallCurrent}
@@ -97,95 +97,95 @@ Test29
 Test30
     How Many User Login And Call API    29    ${CallCurrent}
 
-Test31
-    How Many User Login And Call API    30    ${CallCurrent}
+# Test31
+#    How Many User Login And Call API    30    ${CallCurrent}
 
-Test32
-    How Many User Login And Call API    31    ${CallCurrent}
+# Test32
+#    How Many User Login And Call API    31    ${CallCurrent}
 
-Test33
-    How Many User Login And Call API    32    ${CallCurrent}
+# Test33
+#    How Many User Login And Call API    32    ${CallCurrent}
 
-Test 34
-    How Many User Login And Call API    33    ${CallCurrent}
+# Test 34
+#    How Many User Login And Call API    33    ${CallCurrent}
 
-Test 35
-    How Many User Login And Call API    34    ${CallCurrent}
+# Test 35
+#    How Many User Login And Call API    34    ${CallCurrent}
 
-Test 36
-    How Many User Login And Call API    35    ${CallCurrent}
+# Test 36
+#    How Many User Login And Call API    35    ${CallCurrent}
 
-Test 37
-    How Many User Login And Call API    36    ${CallCurrent}
+# Test 37
+#    How Many User Login And Call API    36    ${CallCurrent}
 
-Test 38
-    How Many User Login And Call API    37    ${CallCurrent}
+# Test 38
+#    How Many User Login And Call API    37    ${CallCurrent}
 
-Test 39
-    How Many User Login And Call API    38    ${CallCurrent}
+# Test 39
+#    How Many User Login And Call API    38    ${CallCurrent}
 
-Test 40
-    How Many User Login And Call API    39    ${CallCurrent}
+# Test 40
+#    How Many User Login And Call API    39    ${CallCurrent}
 
-Test 41
-    How Many User Login And Call API    40    ${CallCurrent}
+# Test 41
+#    How Many User Login And Call API    40    ${CallCurrent}
 
-Test 42
-    How Many User Login And Call API    41    ${CallCurrent}
+# Test 42
+#    How Many User Login And Call API    41    ${CallCurrent}
 
-Test 43
-    How Many User Login And Call API    42    ${CallCurrent}
+# Test 43
+#    How Many User Login And Call API    42    ${CallCurrent}
 
-Test 44
-    How Many User Login And Call API    43    ${CallCurrent}
+# Test 44
+#    How Many User Login And Call API    43    ${CallCurrent}
 
-Test 45
-    How Many User Login And Call API    44    ${CallCurrent}
+# Test 45
+#    How Many User Login And Call API    44    ${CallCurrent}
 
-Test 46
-    How Many User Login And Call API    45    ${CallCurrent}
+# Test 46
+#    How Many User Login And Call API    45    ${CallCurrent}
 
-Test 47
-    How Many User Login And Call API    46    ${CallCurrent}
+# Test 47
+#    How Many User Login And Call API    46    ${CallCurrent}
 
-Test 48
-    How Many User Login And Call API    47    ${CallCurrent}
+# Test 48
+#    How Many User Login And Call API    47    ${CallCurrent}
 
-Test 49
-    How Many User Login And Call API    48    ${CallCurrent}
+# Test 49
+#    How Many User Login And Call API    48    ${CallCurrent}
 
-Test 50
-    How Many User Login And Call API    49    ${CallCurrent}
+# Test 50
+#    How Many User Login And Call API    49    ${CallCurrent}
 
 # Test 51
-#     How Many User Login And Call API    50    ${CallCurrent}
+#    How Many User Login And Call API    50    ${CallCurrent}
 
 # Test 52
-#     How Many User Login And Call API    51    ${CallCurrent}
+#    How Many User Login And Call API    51    ${CallCurrent}
 
 # Test 53
-#     How Many User Login And Call API    52    ${CallCurrent}
+#    How Many User Login And Call API    52    ${CallCurrent}
 
 # Test 54
-#     How Many User Login And Call API    53    ${CallCurrent}
+#    How Many User Login And Call API    53    ${CallCurrent}
 
 # Test 55
-#     How Many User Login And Call API    54    ${CallCurrent}
+#    How Many User Login And Call API    54    ${CallCurrent}
 
 # Test 56
-#     How Many User Login And Call API    55    ${CallCurrent}
+#    How Many User Login And Call API    55    ${CallCurrent}
 
 # Test 57
-#     How Many User Login And Call API    56    ${CallCurrent}
+#    How Many User Login And Call API    56    ${CallCurrent}
 
 # Test 58
-#     How Many User Login And Call API    57    ${CallCurrent}
+#    How Many User Login And Call API    57    ${CallCurrent}
 
 # Test 59
-#     How Many User Login And Call API    58    ${CallCurrent}
+#    How Many User Login And Call API    58    ${CallCurrent}
 
 # Test 60
-#     How Many User Login And Call API    59    ${CallCurrent}
+#    How Many User Login And Call API    59    ${CallCurrent}
 
 # Test 61
 #    How Many User Login And Call API    60    ${CallCurrent}

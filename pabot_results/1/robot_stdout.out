@@ -1,24 +1,23 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
-Test2                                                                   
-  Traceback (most recent call last):
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    File  D:\RPA-CRM\ucrm-testing\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:13
-    T:  Test2    
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    File  D:\RPA-CRM\ucrm-testing\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:14
-      How Many User Login And Call API    1    ${CallCurrent}
-      |  ${CallCurrent} = 30 (str)
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    File  D:\RPA-CRM\ucrm-testing\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:78
-      Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=10s
-      |  ${BtnLoginOutSide} = //*[@id='root']/div[2]/div/div/div[2]/div/button (str)
-______________________________________________________________________________
-| FAIL |
-Element '//*[@id='root']/div[2]/div/div/div[2]/div/button' not visible after 10 seconds.
-------------------------------------------------------------------------------
-CallCenter Action                                                     | FAIL |
-1 test, 0 passed, 1 failed
-==============================================================================
-Output:  D:\RPA-CRM\ucrm-testing\pabot_results\1\output.xml
+Test2                                                                 Login Success with extension: user100@yopmail.com
+Phone= 09023080647
+LinkedID= 788126791
+Extension= 100
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Th?i gian xu?t hi?n tab: 0.33310842514038086 giây | Extension: 100 | S? ?T: 09023080647
+Response: <Response [200]> | Time taken: 02.000000 seconds
+message: 6
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Phone= 09057673262
+LinkedID= 91993113
+Extension= 100
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 0.13763999938964844 giây | Extension: 100 | S? ?T: 09057673262
+Response: <Response [200]> | Time taken: 03.000000 seconds
+message: 16
+Response: <Response [200]> | Time taken: 05.000000 seconds
+Phone= 09031152461
+LinkedID= 308486703
+Extension= 100
