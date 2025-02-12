@@ -9,7 +9,7 @@ ${emailACFC_lab_admin}      labacfc@yopmail.com
 ${pwdACFC_lab_admin}        12345678x@X
 
 ${emailACFC_lab_CS}         tien.nguyenthicam@yopmail.com
-${pwdACFC_lab_CS}           12345678x@XX
+${pwdACFC_lab_CS}           12345678x@X
 
 ${emailACFC_lab_ECOM}       my.nguyenngocthao@yopmail.com
-${pwdACFC_lab_ECOM}         12345678x@XX
+${pwdACFC_lab_ECOM}         12345678x@X

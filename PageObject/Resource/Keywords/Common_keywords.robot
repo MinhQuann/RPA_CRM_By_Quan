@@ -23,37 +23,6 @@ ${API_URL_FIN}      https://lab.connect247.vn/ucrmapi-cti/finesse-integration/ha
 
 
 *** Keywords ***
-Try Click Element Or Execute JavaScript_Xpath
-    [Arguments]    ${xpath}
-    TRY
-        # Lấy phần tử bằng XPath
-        ${element}=    RPA.Browser.Selenium.Get WebElement    ${xpath}
-        # Thử click trực tiếp vào phần tử
-        RPA.Browser.Selenium.Click Element    ${element}
-        Log To Console    Successfully clicked element with xpath: ${xpath}.
-    EXCEPT    ElementNotInteractableException
-        # Nếu không click được thì fallback sang JavaScript
-        Log To Console    Failed to click element with xpath: ${xpath}, using JavaScript instead.
-        RPA.Browser.Selenium.Execute Javascript
-        ...    var element = document.evaluate(arguments[0], document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue;
-        ...    if (element) { element.click(); }
-        ...    ${xpath}
-    END
-
-Try Input Text Or Execute JavaScript_Xpath
-    [Arguments]    ${xpath}    ${text}
-    TRY
-        ${element}=    RPA.Browser.Selenium.Get WebElement    ${xpath}
-        RPA.Browser.Selenium.Input Text    ${xpath}    ${text}
-    EXCEPT    ElementNotInteractableException
-        Log To Console    Failed to input text with xpath: ${xpath}, using JavaScript instead.
-        RPA.Browser.Selenium.Execute Javascript
-        ...    var element = document.evaluate(arguments[0], document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue;
-        ...    if (element) { element.value = arguments[1]; }
-        ...    ${xpath}
-        ...    ${text}
-    END
-
 Try Clear Element Or Excute JavaScript_Xpath
     [Arguments]    ${xpath}
     TRY
@@ -124,3 +93,31 @@ Generate_Random_Gender
 Get Current Time_CRM
     ${current_time}=    Get Current Date    result_format=%d/%m/%Y, %H:%M:%S
     RETURN    ${current_time}
+
+Click Random Element From Linking List
+    [Arguments]    ${xpath}    ${xpath_save}    ${xpath_radiopbtn}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${xpath}    timeout=20s
+    ${elements}=    RPA.Browser.Selenium.Get WebElements    ${xpath}
+    Log To Console    abc:${elements}
+    ${count}=    Get Length    ${elements}
+    Log To Console    abc:${count}
+    ${random_index}=    Evaluate    random.randint(0, ${count} - 1)    modules=random
+    ${random_element}=    Get From List    ${elements}    ${random_index}
+    RPA.Browser.Selenium.Click Element    ${xpath_radiopbtn}
+    RPA.Browser.Selenium.Click Element    ${xpath_save}
+
+Get Text Value By Xpath
+    [Arguments]    ${xpath}
+    ${text}=    RPA.Browser.Selenium.Get Text    ${xpath}
+    RETURN    ${text}
+
+Get 1st _ID at listview
+    [Arguments]    ${xpath}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${xpath}    timeout=20s
+    ${1stID}=    RPA.Browser.Selenium.Get Element Attribute    ${xpath}    id
+    Log To Console    ID of the first <tr> is: ${1stID}
+    RETURN    ${1stID}
+
+Open Consolidated View by 
+    [Arguments]    ${_ID}
+    RPA.Browser.Selenium.Go To    https://lab.connect247.vn/ucrm-ver3/consolidated-view/obj_ticket_00000001/${_ID}

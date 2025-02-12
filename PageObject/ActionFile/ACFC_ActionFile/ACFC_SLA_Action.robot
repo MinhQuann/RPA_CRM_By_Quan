@@ -1,6 +1,7 @@
 *** Settings ***
 Resource    ../../Resource/Keywords/ACFC_Keywords/ACFC_Keywords.robot
 Resource    ../../Resource/Locators/ACFC_Locators/ObjCase_ACFC_Locators.robot
+Resource    ../../Resource/Locators/ACFC_Locators/ObjCase_ACFC_ConsolidatedView_Locators.robot
 Resource    ../../Resource/Keywords/BaseApp_Keywords/LoginPage_Keywords.robot
 Resource    ../../Data/Data.robot
 
@@ -11,6 +12,11 @@ TC01a_CS tạo case và đóng case
     Open Login CRM    ${urlACFC_lab}
     Login With Credentials    ${emailACFC_lab_CS}    ${pwdACFC_lab_CS}
     Click Login Button
+    Create New Record_TYPELEVEL1=ECOM_TYPELEVEL2=    Khiếu nại
+    Sleep    4s
+    ${1stID}=    Get 1st _ID at listview    ${Tbody_Selector_ListView}
+    Open Consolidated View by    ${1stID}
+    Validate_Value_ByCS_Case1    ${Status_SLA_locator}    ${Status_SLA_name_locator}
 
 TC01b_CS tạo case và đóng case
     [Documentation]    Kiểm tra đóng case SLA Type Ecom_Khiếu nại/Đổi trả_New
