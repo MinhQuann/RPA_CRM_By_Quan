@@ -16,13 +16,17 @@ TC01a_CS tạo case và đóng case
     Sleep    4s
     ${1stID}=    Get 1st _ID at listview    ${Tbody_Selector_ListView}
     Open Consolidated View by    ${1stID}
-    Validate_Value_ByCS_Case1    ${Status_SLA_locator}    ${Status_SLA_name_locator}
+    Validate_Value_ByCS_Case1a    ${Status_SLA_locator}    ${Status_SLA_name_locator}
 
 TC01b_CS tạo case và đóng case
     [Documentation]    Kiểm tra đóng case SLA Type Ecom_Khiếu nại/Đổi trả_New
     Open Login CRM    ${urlACFC_lab}
     Login With Credentials    ${emailACFC_lab_CS}    ${pwdACFC_lab_CS}
     Click Login Button
+    ${1stID}=    Get 1st _ID at listview    ${Tbody_Selector_ListView}
+    Open Consolidated View by    ${1stID}
+    Clickbtn_CsClose_case1b
+    Validate_Value_ByCS_Case1b    ${Status_locator}    ${Assignto_locator}    
 
 TC02_CS chuyển case cho ECOM xử lý
     [Documentation]    Kiểm tra chuyển case tới ECOM và chạy SLA Type Ecom_Khiếu nại/Đổi trả_Working
