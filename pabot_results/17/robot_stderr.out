@@ -1,0 +1,890 @@
+2025-02-07 16:09:02,516 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD2F76]
+	(No symbol) [0x00FD435D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x010C3E18]
+	(No symbol) [0x010C3FB6]
+	(No symbol) [0x010B66F0]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x011374A3+25091]
+	(No symbol) [0x010BDC04]
+	(No symbol) [0x00F9B1E9]
+	(No symbol) [0x00FD256B]
+	(No symbol) [0x01001D7A]
+	(No symbol) [0x00FFD851]
+	(No symbol) [0x00FFCDE4]
+	(No symbol) [0x00F7313D]
+	(No symbol) [0x00F7368E]
+	(No symbol) [0x00F73B1D]
+	GetHandleVerifier [0x014307C3+3142947]
+	GetHandleVerifier [0x01441A2B+3213195]
+	GetHandleVerifier [0x0143C412+3191154]
+	GetHandleVerifier [0x011D8720+685184]
+	(No symbol) [0x010C6E1D]
+	(No symbol) [0x00F72E10]
+	(No symbol) [0x00F729C0]
+	GetHandleVerifier [0x014AF20C+3661676]
+	BaseThreadInitThunk [0x75F27BA9+25]
+	RtlInitializeExceptionChain [0x7767C28B+107]
+	RtlClearBits [0x7767C20F+191]
+
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(
+[ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
+C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
+  warnings.warn(

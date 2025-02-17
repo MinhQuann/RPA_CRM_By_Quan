@@ -1,0 +1,130 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test 53                                                               Login Success with extension: user151@yopmail.com
+Phone= 09073516819
+LinkedID= 836064019
+Extension= 151
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 19.609464406967163 giây | Extension: 151 | S? ?T: 09073516819
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 30
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09015347796
+LinkedID= 37054189
+Extension= 151
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.0598454475402832 giây | Extension: 151 | S? ?T: 09015347796
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 12
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Phone= 09035169257
+LinkedID= 848754701
+Extension= 151
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 0.2549173831939697 giây | Extension: 151 | S? ?T: 09035169257
+Response: <Response [200]> | Time taken: 02.000000 seconds
+message: 17
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Phone= 09029198630
+LinkedID= 689275725
+Extension= 151
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Th?i gian xu?t hi?n tab: 47.468616247177124 giây | Extension: 151 | S? ?T: 09029198630
+Response: <Response [200]> | Time taken: 02.000000 seconds
+message: 60
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09044239576
+LinkedID= 541581586
+Extension= 151
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0541424751282 giây | Extension: 151 | S? ?T: 09044239576
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 52
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09074803224
+LinkedID= 616605851
+Extension= 151
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.034521818161 giây | Extension: 151 | S? ?T: 09074803224
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 12
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09032700740
+LinkedID= 550616832
+Extension= 151
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0245668888092 giây | Extension: 151 | S? ?T: 09032700740
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 59
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09059246108
+LinkedID= 763071596
+Extension= 151
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0417582988739 giây | Extension: 151 | S? ?T: 09059246108
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 9
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09052569025
+LinkedID= 456614875
+Extension= 151
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0447351932526 giây | Extension: 151 | S? ?T: 09052569025
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 42
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09026407443
+LinkedID= 126437856
+Extension= 151
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0709090232849 giây | Extension: 151 | S? ?T: 09026407443
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 41
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09032159778
+LinkedID= 148013692
+Extension= 151
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 58.433759450912476 giây | Extension: 151 | S? ?T: 09032159778
+  
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:166
+    T:  Test 53    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:167
+      How Many User Login And Call API    52    ${CallCurrent}
+      |  ${CallCurrent} = 30 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:91
+      How many calls currently and how long does the Popup tab display    ${extension}    ${callcurrent}
+      |  ${extension} = <Unable to define variable value>
+      |  ${callcurrent} = 30 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:31
+      ${i} IN RANGE [ ${CallConCurent} ]    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:31
+      ${i} = 10    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:52
+      RPACallAPI_Finesse    ${LINKEDID RANDOM}    ${extension}    ANSWER    0    ${RANDOMPHONE}    ${CallStartTime}    ${CallEndTime}
+      |  ${LINKEDID RANDOM} = <Unable to define variable value>
+      |  ${extension} = <Unable to define variable value>
+      |  ${RANDOMPHONE} = <Unable to define variable value>
+      |  ${CallStartTime} = 07/02/2025, 17:21:06 (str)
+      |  ${CallEndTime} = <Unable to define variable value>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\Common_keywords.robot:95
+      Post Request    api_session    ${API_URL_FIN}    data=&{PAYLOADRINGING}
+      |  ${API_URL_FIN} = https://lab.connect247.vn/ucrmapi-cti/finesse-integration/handle-response-from-server (str)
+      |  data=&{PAYLOADRINGING} = data={'LinkedID': 148013692, 'CallPhone': '09032159778', 'CallConnectTime': '', 'CallStatus': 'ANSWER', 'Username': '151', 'ExtentionID': '151', 'InOutCall': '0'} (str)
+______________________________________________________________________________
+| FAIL |
+ConnectionError: HTTPSConnectionPool(host='lab.connect247.vn', port=443): Max retries exceeded with url: /ucrmapi-cti/finesse-integration/handle-response-from-server (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000002A79344A8F0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+------------------------------------------------------------------------------
+CallCenter Action                                                     | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  D:\RPA-CRM\pabot_results\12\output.xml

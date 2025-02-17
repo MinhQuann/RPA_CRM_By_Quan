@@ -17,10 +17,9 @@ Login With Invalid Credentials
     Click Login Button
     Verify Unsuccessful Login
 
-Create New User
-    Open Login CRM    ${URL}
-    Login With Credentials    ${email}    ${pwd}
-    Click Login Button
-    Create New User
+# Create New User
+#     Open Login CRM    ${URL}
+#     Login With Credentials    ${email}    ${pwd}
+#     Click Login Button
 
 

@@ -4,12 +4,13 @@ Resource    ../../../../PageObject/Resource/Keywords/Common_keywords.robot
 Library     SeleniumLibrary
 Library     RPA.Browser.Selenium
 Library     RPA.Excel.Files
+Library     RPA.Excel.Application
 Library     Collections
 
 
 *** Keywords ***
 Add User
-    Open Workbook    D:/RPA-CRM/ucrm-testing/PageObject/Data/DataUserEx.xlsx
+   RPA.Excel.Files.Open Workbook    D:/RPA-CRM/ucrm-testing/PageObject/Data/DataUserEx.xlsx
     ${rows}=    Read Worksheet As Table    header=True    name=Trang tính1
     FOR    ${row}    IN    @{rows}
         ${tên}=    Get From Dictionary    ${row}    tên

@@ -7,6 +7,11 @@ Library     RPA.Excel.Files
 Library     Collections
 
 
+*** Variables ***
+${SheetName}        Trang tính1
+${EXCEL_PATH}       D:/RPA-CRM/PageObject/Data/DataUserEx.xlsx
+
+
 *** Keywords ***
 Add Config Finesse
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${SelectObject}    timeout=20s
@@ -16,8 +21,8 @@ Add Config Finesse
     Sleep    5s
     RPA.Browser.Selenium.Click Element    ${MappingUser}
 
-    Open Workbook    D:/RPA-CRM/PageObject/Data/DataUserEx2.xlsx
-    ${rows}=    Read Worksheet As Table    header=True    name=Trang tính1
+    Open Workbook    ${EXCEL_PATH}
+    ${rows}=    Read Worksheet As Table    header=True    name=${SheetName}
     FOR    ${row}    IN    @{rows}
         ${tên}=    Get From Dictionary    ${row}    tên
         ${họ}=    Get From Dictionary    ${row}    họ

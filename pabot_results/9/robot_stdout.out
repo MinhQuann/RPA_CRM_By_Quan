@@ -1,7 +1,101 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
-Test 50                                                                 
+Test 50                                                               Login Success with extension: user148@yopmail.com
+Phone= 09045863758
+LinkedID= 653399575
+Extension= 148
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 22.107529401779175 giây | Extension: 148 | S? ?T: 09045863758
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 57
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09047805704
+LinkedID= 442955350
+Extension= 148
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 12.158082723617554 giây | Extension: 148 | S? ?T: 09047805704
+Response: <Response [200]> | Time taken: 03.000000 seconds
+message: 6
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Phone= 09045606164
+LinkedID= 780464217
+Extension= 148
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 9.192314147949219 giây | Extension: 148 | S? ?T: 09045606164
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 23
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Phone= 09080585971
+LinkedID= 373234985
+Extension= 148
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.22549891471862793 giây | Extension: 148 | S? ?T: 09080585971
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 35
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09097115240
+LinkedID= 649344206
+Extension= 148
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 15.44368314743042 giây | Extension: 148 | S? ?T: 09097115240
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 25
+Response: <Response [200]> | Time taken: 06.000000 seconds
+Phone= 09082807133
+LinkedID= 582199893
+Extension= 148
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 302.10153317451477 giây | Extension: 148 | S? ?T: 09082807133
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 8
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09049390110
+LinkedID= 544834110
+Extension= 148
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0449538230896 giây | Extension: 148 | S? ?T: 09049390110
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 44
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09042665240
+LinkedID= 630227720
+Extension= 148
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0471212863922 giây | Extension: 148 | S? ?T: 09042665240
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 44
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09070946080
+LinkedID= 640627722
+Extension= 148
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0300810337067 giây | Extension: 148 | S? ?T: 09070946080
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 7
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09051595052
+LinkedID= 280840797
+Extension= 148
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0346477031708 giây | Extension: 148 | S? ?T: 09051595052
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 5
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09039977790
+LinkedID= 579371078
+Extension= 148
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.06693983078 giây | Extension: 148 | S? ?T: 09039977790
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 26
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09073001530
+LinkedID= 126592026
+Extension= 148
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 491.40425419807434 giây | Extension: 148 | S? ?T: 09073001530
+  
   Traceback (most recent call last):
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:157
@@ -11,13 +105,32 @@ Test 50
       How Many User Login And Call API    49    ${CallCurrent}
       |  ${CallCurrent} = 30 (str)
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:76
-      Open Headless Chrome Browser    ${urlCTI}
-      |  ${urlCTI} = https://lab.connect247.vn/ucrm-cti/call-center (str)
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:91
+      How many calls currently and how long does the Popup tab display    ${extension}    ${callcurrent}
+      |  ${extension} = <Unable to define variable value>
+      |  ${callcurrent} = 30 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:31
+      ${i} IN RANGE [ ${CallConCurent} ]    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:31
+      ${i} = 11    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:52
+      RPACallAPI_Finesse    ${LINKEDID RANDOM}    ${extension}    ANSWER    0    ${RANDOMPHONE}    ${CallStartTime}    ${CallEndTime}
+      |  ${LINKEDID RANDOM} = <Unable to define variable value>
+      |  ${extension} = <Unable to define variable value>
+      |  ${RANDOMPHONE} = <Unable to define variable value>
+      |  ${CallStartTime} = 07/02/2025, 17:13:51 (str)
+      |  ${CallEndTime} = <Unable to define variable value>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\Common_keywords.robot:95
+      Post Request    api_session    ${API_URL_FIN}    data=&{PAYLOADRINGING}
+      |  ${API_URL_FIN} = https://lab.connect247.vn/ucrmapi-cti/finesse-integration/handle-response-from-server (str)
+      |  data=&{PAYLOADRINGING} = data={'LinkedID': 126592026, 'CallPhone': '09073001530', 'CallConnectTime': '', 'CallStatus': 'ANSWER', 'Username': '148', 'ExtentionID': '148', 'InOutCall': '0'} (str)
 ______________________________________________________________________________
 | FAIL |
-BrowserNotFoundError: Failed to start a browser:
-- Chrome: [WinError 5] Access is denied: 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver.exe'
+ConnectionError: HTTPSConnectionPool(host='lab.connect247.vn', port=443): Max retries exceeded with url: /ucrmapi-cti/finesse-integration/handle-response-from-server (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000027192AA8D00>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
 ------------------------------------------------------------------------------
 CallCenter Action                                                     | FAIL |
 1 test, 0 passed, 1 failed

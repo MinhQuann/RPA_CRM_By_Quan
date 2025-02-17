@@ -1,0 +1,250 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test 51                                                               Login Success with extension: user149@yopmail.com
+Phone= 09098563187
+LinkedID= 509138992
+Extension= 149
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 27.60449504852295 giây | Extension: 149 | S? ?T: 09098563187
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 45
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Phone= 09044746718
+LinkedID= 109666566
+Extension= 149
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 0.29532933235168457 giây | Extension: 149 | S? ?T: 09044746718
+Response: <Response [200]> | Time taken: 05.000000 seconds
+message: 45
+Response: <Response [200]> | Time taken: 05.000000 seconds
+Phone= 09085749755
+LinkedID= 433056409
+Extension= 149
+Response: <Response [200]> | Time taken: 06.000000 seconds
+Th?i gian xu?t hi?n tab: 8.21202301979065 giây | Extension: 149 | S? ?T: 09085749755
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 29
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09088262940
+LinkedID= 10256571
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.025577545166015625 giây | Extension: 149 | S? ?T: 09088262940
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 38
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09097925678
+LinkedID= 188205665
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.027462005615234375 giây | Extension: 149 | S? ?T: 09097925678
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 36
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09075763347
+LinkedID= 901671416
+Extension= 149
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.028661012649536133 giây | Extension: 149 | S? ?T: 09075763347
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 15
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09013947466
+LinkedID= 952821179
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03464055061340332 giây | Extension: 149 | S? ?T: 09013947466
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 35
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09083471581
+LinkedID= 372160447
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.40828418731689453 giây | Extension: 149 | S? ?T: 09083471581
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 51
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09077294601
+LinkedID= 594814188
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03512835502624512 giây | Extension: 149 | S? ?T: 09077294601
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 54
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09048323042
+LinkedID= 177101045
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.032537221908569336 giây | Extension: 149 | S? ?T: 09048323042
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 48
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09023333204
+LinkedID= 392837131
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.032466888427734375 giây | Extension: 149 | S? ?T: 09023333204
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 41
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09084834988
+LinkedID= 537216770
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.04482126235961914 giây | Extension: 149 | S? ?T: 09084834988
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 53
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09089444871
+LinkedID= 622079468
+Extension= 149
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.02360844612121582 giây | Extension: 149 | S? ?T: 09089444871
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 52
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09085131746
+LinkedID= 581919592
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.030202388763427734 giây | Extension: 149 | S? ?T: 09085131746
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 53
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09094789135
+LinkedID= 155466066
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03448057174682617 giây | Extension: 149 | S? ?T: 09094789135
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 33
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09062693402
+LinkedID= 127919468
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.02742457389831543 giây | Extension: 149 | S? ?T: 09062693402
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 30
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09024666691
+LinkedID= 11197019
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.033022403717041016 giây | Extension: 149 | S? ?T: 09024666691
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 22
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09074680804
+LinkedID= 52199648
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03161787986755371 giây | Extension: 149 | S? ?T: 09074680804
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 33
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09067145818
+LinkedID= 929110686
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.032262563705444336 giây | Extension: 149 | S? ?T: 09067145818
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 45
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09084233174
+LinkedID= 435911034
+Extension= 149
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.2542552947998047 giây | Extension: 149 | S? ?T: 09084233174
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 47
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09097392945
+LinkedID= 758099444
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.5001370906829834 giây | Extension: 149 | S? ?T: 09097392945
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 32
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09034450241
+LinkedID= 790731042
+Extension= 149
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.029121875762939453 giây | Extension: 149 | S? ?T: 09034450241
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 8
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09092436813
+LinkedID= 530436455
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.0312044620513916 giây | Extension: 149 | S? ?T: 09092436813
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 9
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09051042271
+LinkedID= 993195820
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.026229143142700195 giây | Extension: 149 | S? ?T: 09051042271
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 51
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09093441265
+LinkedID= 597759117
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.026032447814941406 giây | Extension: 149 | S? ?T: 09093441265
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 5
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09056331999
+LinkedID= 347432137
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03787732124328613 giây | Extension: 149 | S? ?T: 09056331999
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 25
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09058364650
+LinkedID= 921563515
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03381776809692383 giây | Extension: 149 | S? ?T: 09058364650
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 24
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09080939823
+LinkedID= 811859356
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.035916805267333984 giây | Extension: 149 | S? ?T: 09080939823
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 40
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09079232255
+LinkedID= 291251430
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.026625394821166992 giây | Extension: 149 | S? ?T: 09079232255
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 60
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09060913276
+LinkedID= 203864673
+Extension= 149
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03268313407897949 giây | Extension: 149 | S? ?T: 09060913276
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 40
+Response: <Response [200]> | Time taken: 00.000000 seconds
+| PASS |
+------------------------------------------------------------------------------
+CallCenter Action                                                     | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Output:  D:\RPA-CRM\pabot_results\10\output.xml

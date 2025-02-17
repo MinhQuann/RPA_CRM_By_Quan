@@ -1,7 +1,77 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
-Test 41                                                                 
+Test 41                                                               Login Success with extension: user139@yopmail.com
+Phone= 09044520828
+LinkedID= 76713321
+Extension= 139
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 37.05330014228821 giây | Extension: 139 | S? ?T: 09044520828
+Response: <Response [200]> | Time taken: 02.000000 seconds
+message: 20
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09019122300
+LinkedID= 362724199
+Extension= 139
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 4.945640325546265 giây | Extension: 139 | S? ?T: 09019122300
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 58
+Response: <Response [200]> | Time taken: 09.000000 seconds
+Phone= 09035233902
+LinkedID= 300744110
+Extension= 139
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.5821847915649414 giây | Extension: 139 | S? ?T: 09035233902
+Response: <Response [200]> | Time taken: 02.000000 seconds
+message: 10
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09024925942
+LinkedID= 371287195
+Extension= 139
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 905.2163472175598 giây | Extension: 139 | S? ?T: 09024925942
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 9
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09094300391
+LinkedID= 796672126
+Extension= 139
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0386667251587 giây | Extension: 139 | S? ?T: 09094300391
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 58
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09044100236
+LinkedID= 620494555
+Extension= 139
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0278360843658 giây | Extension: 139 | S? ?T: 09044100236
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 34
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09082173304
+LinkedID= 327274756
+Extension= 139
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0345916748047 giây | Extension: 139 | S? ?T: 09082173304
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 39
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09036367591
+LinkedID= 704757995
+Extension= 139
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 600.0470488071442 giây | Extension: 139 | S? ?T: 09036367591
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 27
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09031952187
+LinkedID= 413567551
+Extension= 139
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 466.59489846229553 giây | Extension: 139 | S? ?T: 09031952187
+  
   Traceback (most recent call last):
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:130
@@ -11,13 +81,32 @@ Test 41
       How Many User Login And Call API    40    ${CallCurrent}
       |  ${CallCurrent} = 30 (str)
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:76
-      Open Headless Chrome Browser    ${urlCTI}
-      |  ${urlCTI} = https://lab.connect247.vn/ucrm-cti/call-center (str)
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:91
+      How many calls currently and how long does the Popup tab display    ${extension}    ${callcurrent}
+      |  ${extension} = <Unable to define variable value>
+      |  ${callcurrent} = 30 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:31
+      ${i} IN RANGE [ ${CallConCurent} ]    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:31
+      ${i} = 8    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:52
+      RPACallAPI_Finesse    ${LINKEDID RANDOM}    ${extension}    ANSWER    0    ${RANDOMPHONE}    ${CallStartTime}    ${CallEndTime}
+      |  ${LINKEDID RANDOM} = <Unable to define variable value>
+      |  ${extension} = <Unable to define variable value>
+      |  ${RANDOMPHONE} = <Unable to define variable value>
+      |  ${CallStartTime} = 07/02/2025, 17:14:16 (str)
+      |  ${CallEndTime} = <Unable to define variable value>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\Common_keywords.robot:95
+      Post Request    api_session    ${API_URL_FIN}    data=&{PAYLOADRINGING}
+      |  ${API_URL_FIN} = https://lab.connect247.vn/ucrmapi-cti/finesse-integration/handle-response-from-server (str)
+      |  data=&{PAYLOADRINGING} = data={'LinkedID': 413567551, 'CallPhone': '09031952187', 'CallConnectTime': '', 'CallStatus': 'ANSWER', 'Username': '139', 'ExtentionID': '139', 'InOutCall': '0'} (str)
 ______________________________________________________________________________
 | FAIL |
-BrowserNotFoundError: Failed to start a browser:
-- Chrome: [WinError 5] Access is denied: 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver.exe'
+ConnectionError: HTTPSConnectionPool(host='lab.connect247.vn', port=443): Max retries exceeded with url: /ucrmapi-cti/finesse-integration/handle-response-from-server (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000002CB790E2590>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
 ------------------------------------------------------------------------------
 CallCenter Action                                                     | FAIL |
 1 test, 0 passed, 1 failed

@@ -1,25 +1,250 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
-Test 45                                                                 
-  Traceback (most recent call last):
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:142
-    T:  Test 45    
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:143
-      How Many User Login And Call API    44    ${CallCurrent}
-      |  ${CallCurrent} = 30 (str)
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:76
-      Open Headless Chrome Browser    ${urlCTI}
-      |  ${urlCTI} = https://lab.connect247.vn/ucrm-cti/call-center (str)
-______________________________________________________________________________
-| FAIL |
-BrowserNotFoundError: Failed to start a browser:
-- Chrome: [WinError 5] Access is denied: 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver.exe'
+Test 45                                                               Login Success with extension: user143@yopmail.com
+Phone= 09085858525
+LinkedID= 392910333
+Extension= 143
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 1.679504632949829 giây | Extension: 143 | S? ?T: 09085858525
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 7
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09050399935
+LinkedID= 191354420
+Extension= 143
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 14.395599126815796 giây | Extension: 143 | S? ?T: 09050399935
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 38
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09049946521
+LinkedID= 489604580
+Extension= 143
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Th?i gian xu?t hi?n tab: 9.065215110778809 giây | Extension: 143 | S? ?T: 09049946521
+Response: <Response [200]> | Time taken: 04.000000 seconds
+message: 16
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09077380199
+LinkedID= 150645895
+Extension= 143
+Response: <Response [200]> | Time taken: 05.000000 seconds
+Th?i gian xu?t hi?n tab: 25.699256896972656 giây | Extension: 143 | S? ?T: 09077380199
+Response: <Response [200]> | Time taken: 07.000000 seconds
+message: 16
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09051191184
+LinkedID= 67286967
+Extension= 143
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.14858031272888184 giây | Extension: 143 | S? ?T: 09051191184
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 59
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09073939247
+LinkedID= 850791075
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.034653425216674805 giây | Extension: 143 | S? ?T: 09073939247
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 50
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09086671986
+LinkedID= 79402560
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.06732392311096191 giây | Extension: 143 | S? ?T: 09086671986
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 37
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09094184222
+LinkedID= 81261050
+Extension= 143
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 9.23431134223938 giây | Extension: 143 | S? ?T: 09094184222
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 41
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09049145874
+LinkedID= 785525258
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03220939636230469 giây | Extension: 143 | S? ?T: 09049145874
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 19
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09053973336
+LinkedID= 773951096
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.04556989669799805 giây | Extension: 143 | S? ?T: 09053973336
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 49
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09086781212
+LinkedID= 805832910
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.06121635437011719 giây | Extension: 143 | S? ?T: 09086781212
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 20
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09071612952
+LinkedID= 378166022
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.08098793029785156 giây | Extension: 143 | S? ?T: 09071612952
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 32
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09066072869
+LinkedID= 132372692
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.04481697082519531 giây | Extension: 143 | S? ?T: 09066072869
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 41
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09043583141
+LinkedID= 886339966
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.040613412857055664 giây | Extension: 143 | S? ?T: 09043583141
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 13
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09092689253
+LinkedID= 940103530
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.030816078186035156 giây | Extension: 143 | S? ?T: 09092689253
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 22
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09012316857
+LinkedID= 216946171
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.05138254165649414 giây | Extension: 143 | S? ?T: 09012316857
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 46
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09093431158
+LinkedID= 192421832
+Extension= 143
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.04183530807495117 giây | Extension: 143 | S? ?T: 09093431158
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 24
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09020850666
+LinkedID= 148834222
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.1133732795715332 giây | Extension: 143 | S? ?T: 09020850666
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 54
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09041334450
+LinkedID= 714962200
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.052489280700683594 giây | Extension: 143 | S? ?T: 09041334450
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 59
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09035842671
+LinkedID= 642586439
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.04311203956604004 giây | Extension: 143 | S? ?T: 09035842671
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 27
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09049812611
+LinkedID= 820781127
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.04031991958618164 giây | Extension: 143 | S? ?T: 09049812611
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 27
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09096563200
+LinkedID= 788198863
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.029976367950439453 giây | Extension: 143 | S? ?T: 09096563200
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 11
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09021071175
+LinkedID= 963563925
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.032459259033203125 giây | Extension: 143 | S? ?T: 09021071175
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 42
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09050866550
+LinkedID= 900282108
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.08599328994750977 giây | Extension: 143 | S? ?T: 09050866550
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 9
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09096478431
+LinkedID= 290911411
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.030909299850463867 giây | Extension: 143 | S? ?T: 09096478431
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 57
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09033385752
+LinkedID= 747833144
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.031035184860229492 giây | Extension: 143 | S? ?T: 09033385752
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 15
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09055480557
+LinkedID= 812904681
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.0678398609161377 giây | Extension: 143 | S? ?T: 09055480557
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 16
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09063119408
+LinkedID= 245156437
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.04537391662597656 giây | Extension: 143 | S? ?T: 09063119408
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 15
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09095541023
+LinkedID= 589862433
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.24477815628051758 giây | Extension: 143 | S? ?T: 09095541023
+Response: <Response [200]> | Time taken: 00.000000 seconds
+message: 37
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09083696683
+LinkedID= 487621046
+Extension= 143
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03044438362121582 giây | Extension: 143 | S? ?T: 09083696683
+Response: <Response [200]> | Time taken: 01.000000 seconds
+message: 50
+Response: <Response [200]> | Time taken: 01.000000 seconds
+| PASS |
 ------------------------------------------------------------------------------
-CallCenter Action                                                     | FAIL |
-1 test, 0 passed, 1 failed
+CallCenter Action                                                     | PASS |
+1 test, 1 passed, 0 failed
 ==============================================================================
 Output:  D:\RPA-CRM\pabot_results\4\output.xml

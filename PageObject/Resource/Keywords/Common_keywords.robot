@@ -1,6 +1,7 @@
 *** Settings ***
 Library     RPA.Browser.Selenium
 Library     RPA.Excel.Files
+Library     RPA.Excel.Application
 Library     Collections
 Library     RequestsLibrary
 Library     SeleniumLibrary
@@ -8,7 +9,6 @@ Library     RPA.Browser.Selenium
 Library     String
 Library     Collections
 Library     random
-Library     RPA.Salesforce
 Library     OperatingSystem
 Library     DateTime
 Library     Process
@@ -120,7 +120,6 @@ Generate_Random_Gender
     ${Gender}=    Evaluate    random.choice(${Gender})
     ${Gender_}=    Set Variable    ${Gender}
     RETURN    ${Gender_}
-
 
 Get Current Time_CRM
     ${current_time}=    Get Current Date    result_format=%d/%m/%Y, %H:%M:%S
