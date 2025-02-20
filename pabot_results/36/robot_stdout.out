@@ -1,0 +1,16 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test 37                                                               Login Success with extension: user135@yopmail.com
+Phone= 09076974921
+LinkedID= 710202036
+Extension= 135
+Response: <Response [200]> | Time taken: 20.000000 seconds
+Th?i gian xu?t hi?n tab: 20.235514879226685 giây | Extension: 135 | S? ?T: 09076974921
+Response: <Response [200]> | Time taken: 06.000000 seconds
+message: 6
+Response: <Response [200]> | Time taken: 13.000000 seconds
+Phone= 09031806979
+LinkedID= 790702255
+Extension= 135
+Response: <Response [200]> | Time taken: 12.000000 seconds

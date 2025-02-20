@@ -1,6 +1,7 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
+<<<<<<< HEAD
 Test 44                                                               Login Success with extension: user142@yopmail.com
 Phone= 09054183750
 LinkedID= 481044239
@@ -243,8 +244,31 @@ Response: <Response [200]> | Time taken: 01.000000 seconds
 message: 54
 Response: <Response [200]> | Time taken: 00.000000 seconds
 | PASS |
+=======
+<<<<<<< HEAD
+Test4                                                                 
+=======
+Test 44                                                                 
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:139
+    T:  Test 44    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:140
+      How Many User Login And Call API    43    ${CallCurrent}
+      |  ${CallCurrent} = 30 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:76
+      Open Headless Chrome Browser    ${urlCTI}
+      |  ${urlCTI} = https://lab.connect247.vn/ucrm-cti/call-center (str)
+______________________________________________________________________________
+| FAIL |
+BrowserNotFoundError: Failed to start a browser:
+- Chrome: [WinError 5] Access is denied: 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\Bui Nguyen Minh Quan\\AppData\\Local\\robocorp\\webdrivers\\.wdm\\drivers\\chromedriver\\win64\\132.0.6834.159\\chromedriver.exe'
+>>>>>>> 305bd833c4fc9e0f157f1b232ac30d32af25bd6c
 ------------------------------------------------------------------------------
 CallCenter Action                                                     | PASS |
 1 test, 1 passed, 0 failed
 ==============================================================================
 Output:  D:\RPA-CRM\pabot_results\3\output.xml
+>>>>>>> 5ab9caba76795979189581f95b299faaabc6d669

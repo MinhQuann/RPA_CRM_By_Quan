@@ -33,7 +33,6 @@ How many calls currently and how long does the Popup tab display
         ${RANDOMPHONE}=    Generate_Phone
         ${CallStartTime}=    Get Current Time_CRM
         ${CallEndTime}=    Get Current Time_CRM
-        ${sleep_time}=    Random_number    5    60
         Log To Console    Phone= ${RANDOMPHONE}
         Log To Console    LinkedID= ${LINKEDID RANDOM}
         Log To Console    Extension= ${extension}
@@ -44,10 +43,7 @@ How many calls currently and how long does the Popup tab display
         ...    RINGING
         ...    0
         ...    ${RANDOMPHONE}
-        ...    ${CallStartTime}
-        ...    ${CallEndTime}
         Wait For Element To Appear Tab    ${ELEMENT_CLASS}    ${extension}    ${RANDOMPHONE}
-        # Wait For Element To Appear Component Contact    ${Component_Contact}
         Sleep    3s
         RPACallAPI_Finesse
         ...    ${LINKEDID RANDOM}
@@ -55,10 +51,7 @@ How many calls currently and how long does the Popup tab display
         ...    ANSWER
         ...    0
         ...    ${RANDOMPHONE}
-        ...    ${CallStartTime}
-        ...    ${CallEndTime}
-        Sleep    ${sleep_time}s
-        Log To Console    message: ${sleep_time}
+        Sleep    30s
         ${CallEndTime2}=    Get Current Time_CRM
         RPACallAPI_Finesse
         ...    ${LINKEDID RANDOM}
@@ -66,8 +59,6 @@ How many calls currently and how long does the Popup tab display
         ...    SUCCESS
         ...    0
         ...    ${RANDOMPHONE}
-        ...    ${CallStartTime}
-        ...    ${CallEndTime2}
     END
 
 How Many User Login And Call API
@@ -75,7 +66,7 @@ How Many User Login And Call API
     ${extension}=    Get From List    ${Extension2}    ${number_users}
     RPA.Browser.Selenium.Open Headless Chrome Browser    ${urlCTI}
     # RPA.Browser.Selenium.Open Browser    ${urlCTI}    chrome
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=10s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=20s
     RPA.Browser.Selenium.Click Element    ${BtnLoginOutSide}
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${EmaiLogin}
     ${email}=    Set Variable    user${extension}@yopmail.com
@@ -95,7 +86,7 @@ How Many User Login And Call API_OPEN
     ${extension}=    Get From List    ${Extension2}    ${number_users}
     # RPA.Browser.Selenium.Open Headless Chrome Browser    ${urlCTI}
     RPA.Browser.Selenium.Open Browser    ${urlCTI}    chrome
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=10s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=20s
     RPA.Browser.Selenium.Click Element    ${BtnLoginOutSide}
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${EmaiLogin}
     ${email}=    Set Variable    user${extension}@yopmail.com
@@ -112,9 +103,11 @@ How Many User Login And Call API_OPEN
 Wait For Element To Appear Tab
     [Arguments]    ${locator}    ${extensions}    ${Phone}
     ${start_time}=    Get Current Time
-    Run Keyword And Ignore Error    RPA.Browser.Selenium.Wait Until Element Is Visible    ${locator}    timeout=20s
+    Run Keyword And Return Status   RPA.Browser.Selenium.Wait Until Element Is Visible    ${locator}    timeout=20s
+    ${element_visible}=    Run Keyword And Return Status    RPA.Browser.Selenium.Wait Until Element Is Visible    ${locator}    timeout=0s
     ${end_time}=    Get Current Time
     ${duration}=    Measure Elapsed Time    ${start_time}    ${end_time}
+
     Log To Console    Thời gian xuất hiện tab: ${duration} giây | Extension: ${extensions} | Số ĐT: ${Phone}
     Log    Thời gian xuất hiện tab: ${duration} giây | Extension: ${extensions} | Số ĐT: ${Phone}
 

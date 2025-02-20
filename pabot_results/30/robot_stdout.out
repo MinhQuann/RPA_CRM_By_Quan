@@ -1,0 +1,16 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test31                                                                Login Success with extension: user129@yopmail.com
+Phone= 09082349789
+LinkedID= 901008070
+Extension= 129
+Response: <Response [200]> | Time taken: 07.000000 seconds
+Th?i gian xu?t hi?n tab: 20.306819915771484 giây | Extension: 129 | S? ?T: 09082349789
+Response: <Response [200]> | Time taken: 10.000000 seconds
+message: 29
+Response: <Response [200]> | Time taken: 08.000000 seconds
+Phone= 09058012292
+LinkedID= 587053018
+Extension= 129
+Response: <Response [200]> | Time taken: 03.000000 seconds

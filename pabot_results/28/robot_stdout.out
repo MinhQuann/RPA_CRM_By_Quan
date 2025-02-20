@@ -1,0 +1,16 @@
+==============================================================================
+CallCenter Action                                                             
+==============================================================================
+Test29                                                                Login Success with extension: user127@yopmail.com
+Phone= 09089573527
+LinkedID= 858730399
+Extension= 127
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 21.059773683547974 giây | Extension: 127 | S? ?T: 09089573527
+Response: <Response [200]> | Time taken: 16.000000 seconds
+message: 36
+Response: <Response [200]> | Time taken: 12.000000 seconds
+Phone= 09058132979
+LinkedID= 131569997
+Extension= 127
+Response: <Response [200]> | Time taken: 04.000000 seconds

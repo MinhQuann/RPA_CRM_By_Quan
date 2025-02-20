@@ -1,7 +1,15 @@
 *** Variables ***
-${email}        annacasavn2024@yopmail.com
-${pwd}          12345678x@X
+${email}                    annacasavn2024@yopmail.com
+${pwd}                      12345678x@X
 
+${urlCTI}                   https://lab.connect247.vn/ucrm-cti/call-center
 
-${urlCTI}       https://lab.connect247.vn/ucrm-cti/call-center
+${urlACFC_lab}              https://lab.connect247.vn/ucrm-ver3/objects/obj_ticket_00000001/default-view
+${emailACFC_lab_admin}      labacfc@yopmail.com
+${pwdACFC_lab_admin}        12345678x@X
 
+${emailACFC_lab_CS}         tien.nguyenthicam@yopmail.com
+${pwdACFC_lab_CS}           12345678x@X
+
+${emailACFC_lab_ECOM}       my.nguyenngocthao@yopmail.com
+${pwdACFC_lab_ECOM}         12345678x@X

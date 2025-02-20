@@ -1,6 +1,28 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
+<<<<<<< HEAD
+Test2                                                                 Login Success with extension: user100@yopmail.com
+Phone= 09023080647
+LinkedID= 788126791
+Extension= 100
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Th?i gian xu?t hi?n tab: 0.33310842514038086 giây | Extension: 100 | S? ?T: 09023080647
+Response: <Response [200]> | Time taken: 02.000000 seconds
+message: 6
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Phone= 09057673262
+LinkedID= 91993113
+Extension= 100
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 0.13763999938964844 giây | Extension: 100 | S? ?T: 09057673262
+Response: <Response [200]> | Time taken: 03.000000 seconds
+message: 16
+Response: <Response [200]> | Time taken: 05.000000 seconds
+Phone= 09031152461
+LinkedID= 308486703
+Extension= 100
+=======
 Test 42                                                               Login Success with extension: user140@yopmail.com
 Phone= 09017995621
 LinkedID= 579648132
@@ -128,3 +150,4 @@ CallCenter Action                                                     | FAIL |
 1 test, 0 passed, 1 failed
 ==============================================================================
 Output:  D:\RPA-CRM\pabot_results\1\output.xml
+>>>>>>> 5ab9caba76795979189581f95b299faaabc6d669

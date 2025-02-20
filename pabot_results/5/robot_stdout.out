@@ -1,6 +1,7 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
+<<<<<<< HEAD
 Test 46                                                               Login Success with extension: user144@yopmail.com
 Phone= 09061770305
 LinkedID= 912887836
@@ -80,6 +81,12 @@ Extension= 144
 Response: <Response [200]> | Time taken: 00.000000 seconds
 Th?i gian xu?t hi?n tab: 430.86189579963684 giây | Extension: 144 | S? ?T: 09038116261
   
+=======
+<<<<<<< HEAD
+Test6                                                                 
+=======
+Test 46                                                                 
+>>>>>>> 305bd833c4fc9e0f157f1b232ac30d32af25bd6c
   Traceback (most recent call last):
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:145
@@ -120,3 +127,4 @@ CallCenter Action                                                     | FAIL |
 1 test, 0 passed, 1 failed
 ==============================================================================
 Output:  D:\RPA-CRM\pabot_results\5\output.xml
+>>>>>>> 5ab9caba76795979189581f95b299faaabc6d669

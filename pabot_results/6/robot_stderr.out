@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 2025-02-07 16:09:02,804 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
 [ WARN ] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BE9A114E0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f9eccd370dba2009c356df2d9803ba6e/screenshot
 [ WARN ] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BE99EE800>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f9eccd370dba2009c356df2d9803ba6e/screenshot
 [ WARN ] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BE9A114B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f9eccd370dba2009c356df2d9803ba6e/screenshot
 [ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: HTTPConnectionPool(host='localhost', port=55108): Max retries exceeded with url: /session/f9eccd370dba2009c356df2d9803ba6e/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BE9A10C70>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+=======
+<<<<<<< HEAD
+2025-02-07 15:17:30,077 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
+=======
+2025-02-07 15:17:23,040 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
+>>>>>>> 5ab9caba76795979189581f95b299faaabc6d669
+>>>>>>> 305bd833c4fc9e0f157f1b232ac30d32af25bd6c

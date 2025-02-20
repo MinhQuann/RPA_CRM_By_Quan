@@ -1,6 +1,7 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
+<<<<<<< HEAD
 Test 50                                                               Login Success with extension: user148@yopmail.com
 Phone= 09045863758
 LinkedID= 653399575
@@ -96,6 +97,12 @@ Extension= 148
 Response: <Response [200]> | Time taken: 00.000000 seconds
 Th?i gian xu?t hi?n tab: 491.40425419807434 giây | Extension: 148 | S? ?T: 09073001530
   
+=======
+<<<<<<< HEAD
+Test10                                                                
+=======
+Test 50                                                                 
+>>>>>>> 305bd833c4fc9e0f157f1b232ac30d32af25bd6c
   Traceback (most recent call last):
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:157
@@ -136,3 +143,4 @@ CallCenter Action                                                     | FAIL |
 1 test, 0 passed, 1 failed
 ==============================================================================
 Output:  D:\RPA-CRM\pabot_results\9\output.xml
+>>>>>>> 5ab9caba76795979189581f95b299faaabc6d669

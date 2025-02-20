@@ -1,6 +1,7 @@
 ==============================================================================
 CallCenter Action                                                             
 ==============================================================================
+<<<<<<< HEAD
 Test 41                                                               Login Success with extension: user139@yopmail.com
 Phone= 09044520828
 LinkedID= 76713321
@@ -72,6 +73,31 @@ Extension= 139
 Response: <Response [200]> | Time taken: 00.000000 seconds
 Th?i gian xu?t hi?n tab: 466.59489846229553 giây | Extension: 139 | S? ?T: 09031952187
   
+=======
+<<<<<<< HEAD
+Tes1                                                                  Login Success with extension: user99@yopmail.com
+Phone= 09041969033
+LinkedID= 543756882
+Extension= 99
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Th?i gian xu?t hi?n tab: 23.05089282989502 giây | Extension: 99 | S? ?T: 09041969033
+Response: <Response [200]> | Time taken: 14.000000 seconds
+message: 18
+Response: <Response [200]> | Time taken: 07.000000 seconds
+Phone= 09042243734
+LinkedID= 800788429
+Extension= 99
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Th?i gian xu?t hi?n tab: 20.25447964668274 giây | Extension: 99 | S? ?T: 09042243734
+Response: <Response [200]> | Time taken: 05.000000 seconds
+message: 21
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09063029309
+LinkedID= 797104838
+Extension= 99
+=======
+Test 41                                                                 
+>>>>>>> 305bd833c4fc9e0f157f1b232ac30d32af25bd6c
   Traceback (most recent call last):
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\CallCenter_Action.robot:130
@@ -112,3 +138,4 @@ CallCenter Action                                                     | FAIL |
 1 test, 0 passed, 1 failed
 ==============================================================================
 Output:  D:\RPA-CRM\pabot_results\0\output.xml
+>>>>>>> 5ab9caba76795979189581f95b299faaabc6d669

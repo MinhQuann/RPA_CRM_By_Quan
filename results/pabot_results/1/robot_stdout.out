@@ -1,0 +1,80 @@
+==============================================================================
+PopupCall Test Action                                                         
+==============================================================================
+Test2                                                                 Login Success with extension: user100@yopmail.com
+Phone= 09097578290
+LinkedID= 501403134
+Extension= 100
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 8.732437133789062 giây | Extension: 100 | S? ?T: 09097578290
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09041979572
+LinkedID= 834927043
+Extension= 100
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 3.8372223377227783 giây | Extension: 100 | S? ?T: 09041979572
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09013173242
+LinkedID= 354101804
+Extension= 100
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.23642897605895996 giây | Extension: 100 | S? ?T: 09013173242
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09077365520
+LinkedID= 594816792
+Extension= 100
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.35271787643432617 giây | Extension: 100 | S? ?T: 09077365520
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09068164337
+LinkedID= 241423124
+Extension= 100
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 6.655140161514282 giây | Extension: 100 | S? ?T: 09068164337
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09079229231
+LinkedID= 838744172
+Extension= 100
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.18587827682495117 giây | Extension: 100 | S? ?T: 09079229231
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09077679616
+LinkedID= 389895827
+Extension= 100
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.1835465431213379 giây | Extension: 100 | S? ?T: 09077679616
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09085861514
+LinkedID= 930274224
+Extension= 100
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.36867356300354004 giây | Extension: 100 | S? ?T: 09085861514
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09063831453
+LinkedID= 614592859
+Extension= 100
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 0.11101102828979492 giây | Extension: 100 | S? ?T: 09063831453
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09040144882
+LinkedID= 662485385
+Extension= 100
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.2669181823730469 giây | Extension: 100 | S? ?T: 09040144882
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+| PASS |
+------------------------------------------------------------------------------
+PopupCall Test Action                                                 | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Output:  D:\RPA-CRM\results\pabot_results\1\output.xml
