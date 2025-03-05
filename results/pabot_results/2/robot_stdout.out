@@ -2,79 +2,106 @@
 PopupCall Test Action                                                         
 ==============================================================================
 Test3                                                                 Login Success with extension: user101@yopmail.com
-Phone= 09012797289
-LinkedID= 11466518
+Phone= 09028910787
+LinkedID= 950403105
+Extension= 101
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 10.94062352180481 giây | Extension: 101 | S? ?T: 09028910787
+Th?i gian xu?t hi?n tab: 0.05935835838317871 giây
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Response: <Response [200]> | Time taken: 07.000000 seconds
+Phone= 09090454861
+LinkedID= 787098376
+Extension= 101
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.1830766201019287 giây | Extension: 101 | S? ?T: 09090454861
+Th?i gian xu?t hi?n tab: 0.056311607360839844 giây
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09054360435
+LinkedID= 109279773
+Extension= 101
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 0.03846096992492676 giây | Extension: 101 | S? ?T: 09054360435
+Th?i gian xu?t hi?n tab: 20.162650108337402 giây
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09022212629
+LinkedID= 900528374
+Extension= 101
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 0.07650899887084961 giây | Extension: 101 | S? ?T: 09022212629
+Th?i gian xu?t hi?n tab: 20.954407930374146 giây
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09066045045
+LinkedID= 199841398
 Extension= 101
 Response: <Response [200]> | Time taken: 03.000000 seconds
-Th?i gian xu?t hi?n tab: 2.223437786102295 giây | Extension: 101 | S? ?T: 09012797289
+Th?i gian xu?t hi?n tab: 0.028759002685546875 giây | Extension: 101 | S? ?T: 09066045045
+Th?i gian xu?t hi?n tab: 20.199809312820435 giây
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Phone= 09043601363
+LinkedID= 179787403
+Extension= 101
+Response: <Response [200]> | Time taken: 05.000000 seconds
+Th?i gian xu?t hi?n tab: 0.030914783477783203 giây | Extension: 101 | S? ?T: 09043601363
+Th?i gian xu?t hi?n tab: 20.266534090042114 giây
+Response: <Response [200]> | Time taken: 00.000000 seconds
 Response: <Response [200]> | Time taken: 01.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09041475580
-LinkedID= 973340385
+Phone= 09023966128
+LinkedID= 939613812
 Extension= 101
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 0.24396157264709473 giây | Extension: 101 | S? ?T: 09041475580
-Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 0.028426408767700195 giây | Extension: 101 | S? ?T: 09023966128
+Th?i gian xu?t hi?n tab: 20.18811321258545 giây
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09050513498
-LinkedID= 84737859
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09018239851
+LinkedID= 55823416
 Extension= 101
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 0.12385678291320801 giây | Extension: 101 | S? ?T: 09050513498
+Th?i gian xu?t hi?n tab: 0.045874595642089844 giây | Extension: 101 | S? ?T: 09018239851
+Th?i gian xu?t hi?n tab: 20.18778967857361 giây
+Response: <Response [200]> | Time taken: 03.000000 seconds
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09019930807
-LinkedID= 824389770
-Extension= 101
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Th?i gian xu?t hi?n tab: 0.2854177951812744 giây | Extension: 101 | S? ?T: 09019930807
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09065643943
-LinkedID= 619297991
+Phone= 09049775858
+LinkedID= 710089857
 Extension= 101
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 0.14648222923278809 giây | Extension: 101 | S? ?T: 09065643943
+Th?i gian xu?t hi?n tab: 0.024659156799316406 giây | Extension: 101 | S? ?T: 09049775858
+Th?i gian xu?t hi?n tab: 20.125438928604126 giây
 Response: <Response [200]> | Time taken: 00.000000 seconds
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09084555623
-LinkedID= 578335015
+Phone= 09098049724
+LinkedID= 988581866
 Extension= 101
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 3.3198623657226562 giây | Extension: 101 | S? ?T: 09084555623
+Th?i gian xu?t hi?n tab: 0.06283259391784668 giây | Extension: 101 | S? ?T: 09098049724
+Th?i gian xu?t hi?n tab: 20.240233898162842 giây
 Response: <Response [200]> | Time taken: 00.000000 seconds
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09094776741
-LinkedID= 599387510
-Extension= 101
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 0.14115381240844727 giây | Extension: 101 | S? ?T: 09094776741
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09069127784
-LinkedID= 88009652
-Extension= 101
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Th?i gian xu?t hi?n tab: 0.7649879455566406 giây | Extension: 101 | S? ?T: 09069127784
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09047213329
-LinkedID= 702300525
-Extension= 101
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 0.18056154251098633 giây | Extension: 101 | S? ?T: 09047213329
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09053626154
-LinkedID= 999800303
-Extension= 101
-Response: <Response [200]> | Time taken: 01.000000 seconds
-Th?i gian xu?t hi?n tab: 0.27684521675109863 giây | Extension: 101 | S? ?T: 09053626154
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-| PASS |
+| FAIL |
+Several failures occurred:
+
+1) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+2) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+3) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+4) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+5) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+6) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+7) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+8) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
 ------------------------------------------------------------------------------
-PopupCall Test Action                                                 | PASS |
-1 test, 1 passed, 0 failed
+PopupCall Test Action                                                 | FAIL |
+1 test, 0 passed, 1 failed
 ==============================================================================
 Output:  D:\RPA-CRM\results\pabot_results\2\output.xml

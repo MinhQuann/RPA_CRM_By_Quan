@@ -10,4 +10,4 @@ Library     BuiltIn
 *** Variables ***
 # Call Center
 ${ELEMENT_CLASS}        //div[contains(@class, 'ant-tabs-tab-active')]
-${Component_Contact}    //div[@class='title' and text()='Thông tin khách hàng - Popup Call']
+${Component_Contact}    //label[@title="Mã người liên hệ"]

@@ -23,7 +23,13 @@ ${API_URL_FIN}      https://lab.connect247.vn/ucrmapi-cti/finesse-integration/ha
 
 # *** Tasks ***
 # Test
-#     RPACallAPI_Finesse    2221212    99    RINGING    1    0908776552
+#     FOR    ${i}    IN    1000
+#         ${LINKEDID RANDOM}=    random_number    1    1000000000
+#         ${RANDOMPHONE}=    Generate_Phone
+#         RPACallAPI_Finesse    ${LINKEDID RANDOM}    99    RINGING    1    0908776552
+        
+#     END
+    
 
 
 *** Keywords ***
@@ -125,3 +131,6 @@ Get 1st _ID at listview
 Open Consolidated View by
     [Arguments]    ${_ID}
     RPA.Browser.Selenium.Go To    https://lab.connect247.vn/ucrm-ver3/consolidated-view/obj_ticket_00000001/${_ID}
+
+
+

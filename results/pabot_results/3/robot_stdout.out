@@ -2,79 +2,157 @@
 PopupCall Test Action                                                         
 ==============================================================================
 Test4                                                                 Login Success with extension: user102@yopmail.com
-Phone= 09081264125
-LinkedID= 41706622
+Phone= 09038714308
+LinkedID= 925194782
+Extension= 102
+Response: <Response [200]> | Time taken: 01.000000 seconds
+  
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\PopupCall_Test_Action.robot:19
+    T:  Test4    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\ActionFile\BaseApp_ActionFile\PopupCall_Test_Action.robot:20
+      How Many User Login And Call API    3    ${CallCurrent}
+      |  ${CallCurrent} = 10 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:83
+      How many calls currently and how long does the Popup tab display    ${extension}    ${callcurrent}
+      |  ${extension} = <Unable to define variable value>
+      |  ${callcurrent} = 10 (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:31
+      ${i} IN RANGE [ ${CallConCurent} ]    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:31
+      ${i} = 0    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:46
+      Wait For Element To Appear Tab    ${ELEMENT_CLASS}    ${extension}    ${RANDOMPHONE}
+      |  ${ELEMENT_CLASS} = //div[contains(@class, 'ant-tabs-tab-active')] (str)
+      |  ${extension} = <Unable to define variable value>
+      |  ${RANDOMPHONE} = <Unable to define variable value>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:107
+      Run Keyword And Continue On Failure    RPA.Browser.Selenium.Wait Until Element Is Visible    ${locator}    timeout=20s
+      |  ${locator} = //div[contains(@class, 'ant-tabs-tab-active')] (str)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  D:\RPA-CRM\PageObject\Resource\Keywords\BaseApp_Keywords\CallCenter_Keywords.robot:107
+      Wait Until Element Is Visible    ${locator}    timeout=20s
+      |  ${locator} = //div[contains(@class, 'ant-tabs-tab-active')] (str)
+______________________________________________________________________________
+Th?i gian xu?t hi?n tab: 20.6270432472229 giây | Extension: 102 | S? ?T: 09038714308
+Th?i gian xu?t hi?n tab: 20.3668315410614 giây
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Response: <Response [200]> | Time taken: 08.000000 seconds
+Phone= 09026493280
+LinkedID= 912885441
+Extension= 102
+Response: <Response [200]> | Time taken: 10.000000 seconds
+Th?i gian xu?t hi?n tab: 20.23618745803833 giây | Extension: 102 | S? ?T: 09026493280
+Th?i gian xu?t hi?n tab: 20.32420253753662 giây
+Response: <Response [200]> | Time taken: 08.000000 seconds
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Phone= 09064226099
+LinkedID= 895795320
 Extension= 102
 Response: <Response [200]> | Time taken: 02.000000 seconds
-Th?i gian xu?t hi?n tab: 20.64474654197693 giây | Extension: 102 | S? ?T: 09081264125
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09082823414
-LinkedID= 131576907
-Extension= 102
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 20.58107829093933 giây | Extension: 102 | S? ?T: 09082823414
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09053796630
-LinkedID= 183610050
-Extension= 102
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 20.322473764419556 giây | Extension: 102 | S? ?T: 09053796630
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09089100330
-LinkedID= 945679152
-Extension= 102
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 21.008306980133057 giây | Extension: 102 | S? ?T: 09089100330
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09045748471
-LinkedID= 433377158
-Extension= 102
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 20.806443214416504 giây | Extension: 102 | S? ?T: 09045748471
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09021710606
-LinkedID= 728810969
-Extension= 102
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 20.486844778060913 giây | Extension: 102 | S? ?T: 09021710606
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09081613339
-LinkedID= 573805910
+Th?i gian xu?t hi?n tab: 20.366640329360962 giây | Extension: 102 | S? ?T: 09064226099
+Th?i gian xu?t hi?n tab: 20.29669976234436 giây
+Response: <Response [200]> | Time taken: 03.000000 seconds
+Response: <Response [200]> | Time taken: 04.000000 seconds
+Phone= 09081721329
+LinkedID= 328314485
 Extension= 102
 Response: <Response [200]> | Time taken: 01.000000 seconds
-Th?i gian xu?t hi?n tab: 20.31403112411499 giây | Extension: 102 | S? ?T: 09081613339
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09024684000
-LinkedID= 689706201
-Extension= 102
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 20.335025548934937 giây | Extension: 102 | S? ?T: 09024684000
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Phone= 09041742814
-LinkedID= 461495930
-Extension= 102
-Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 20.27503490447998 giây | Extension: 102 | S? ?T: 09041742814
-Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 20.186854362487793 giây | Extension: 102 | S? ?T: 09081721329
+Th?i gian xu?t hi?n tab: 20.159608840942383 giây
 Response: <Response [200]> | Time taken: 01.000000 seconds
-Phone= 09022349714
-LinkedID= 126937912
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09078522981
+LinkedID= 136067327
+Extension= 102
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 20.304441928863525 giây | Extension: 102 | S? ?T: 09078522981
+Th?i gian xu?t hi?n tab: 20.22453784942627 giây
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09027074952
+LinkedID= 684969826
+Extension= 102
+Response: <Response [200]> | Time taken: 02.000000 seconds
+Th?i gian xu?t hi?n tab: 20.190656423568726 giây | Extension: 102 | S? ?T: 09027074952
+Th?i gian xu?t hi?n tab: 20.19358515739441 giây
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09083185668
+LinkedID= 204736097
+Extension= 102
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Th?i gian xu?t hi?n tab: 20.208038330078125 giây | Extension: 102 | S? ?T: 09083185668
+Th?i gian xu?t hi?n tab: 20.30040192604065 giây
+Response: <Response [200]> | Time taken: 01.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09065412341
+LinkedID= 898035086
 Extension= 102
 Response: <Response [200]> | Time taken: 00.000000 seconds
-Th?i gian xu?t hi?n tab: 20.37123966217041 giây | Extension: 102 | S? ?T: 09022349714
+Th?i gian xu?t hi?n tab: 20.29164147377014 giây | Extension: 102 | S? ?T: 09065412341
+Th?i gian xu?t hi?n tab: 20.261617183685303 giây
 Response: <Response [200]> | Time taken: 00.000000 seconds
 Response: <Response [200]> | Time taken: 00.000000 seconds
-| PASS |
+Phone= 09068061283
+LinkedID= 572028382
+Extension= 102
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 20.290473461151123 giây | Extension: 102 | S? ?T: 09068061283
+Th?i gian xu?t hi?n tab: 20.311566591262817 giây
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Phone= 09022374469
+LinkedID= 1253924
+Extension= 102
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Th?i gian xu?t hi?n tab: 20.23135733604431 giây | Extension: 102 | S? ?T: 09022374469
+Th?i gian xu?t hi?n tab: 20.29298686981201 giây
+Response: <Response [200]> | Time taken: 00.000000 seconds
+Response: <Response [200]> | Time taken: 00.000000 seconds
+| FAIL |
+Several failures occurred:
+
+1) Element '//div[contains(@class, 'ant-tabs-tab-active')]' not visible after 20 seconds.
+
+2) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+3) Element '//div[contains(@class, 'ant-tabs-tab-active')]' not visible after 20 seconds.
+
+4) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+5) Element '//div[contains(@class, 'ant-tabs-tab-active')]' not visible after 20 seconds.
+
+6) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+7) Element '//div[contains(@class, 'ant-tabs-tab-active')]' not visible after 20 seconds.
+
+    [ Message content over the limit has been removed. ]
+
+13) Element '//div[contains(@class, 'ant-tabs-tab-active')]' not visible after 20 seconds.
+
+14) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+15) Element '//div[contains(@class, 'ant-tabs-tab-active')]' not visible after 20 seconds.
+
+16) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+17) Element '//div[contains(@class, 'ant-tabs-tab-active')]' not visible after 20 seconds.
+
+18) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
+
+19) Element '//div[contains(@class, 'ant-tabs-tab-active')]' not visible after 20 seconds.
+
+20) Element '//label[@title="Mã ng??i liên h?"]' not visible after 20 seconds.
 ------------------------------------------------------------------------------
-PopupCall Test Action                                                 | PASS |
-1 test, 1 passed, 0 failed
+PopupCall Test Action                                                 | FAIL |
+1 test, 0 passed, 1 failed
 ==============================================================================
 Output:  D:\RPA-CRM\results\pabot_results\3\output.xml

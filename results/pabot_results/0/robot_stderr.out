@@ -1,4 +1,4 @@
-2025-02-19 17:04:53,689 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
+2025-02-25 10:42:19,247 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
@@ -20,6 +20,8 @@ C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-p
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
@@ -29,6 +31,8 @@ C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-p
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
@@ -38,6 +42,8 @@ C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-p
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
@@ -47,54 +53,8 @@ C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-p
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
@@ -104,54 +64,8 @@ C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-p
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
@@ -161,54 +75,8 @@ C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-p
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
@@ -218,54 +86,8 @@ C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-p
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
@@ -275,54 +97,8 @@ C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-p
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
-[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=133.0.6943.126)
-Stacktrace:
-	GetHandleVerifier [0x00007FF682836EE5+28773]
-	(No symbol) [0x00007FF6827A25D0]
-	(No symbol) [0x00007FF682638FAA]
-	(No symbol) [0x00007FF682611573]
-	(No symbol) [0x00007FF6826BEE3E]
-	(No symbol) [0x00007FF6826DEFE2]
-	(No symbol) [0x00007FF6826B7023]
-	(No symbol) [0x00007FF68267FF5E]
-	(No symbol) [0x00007FF6826811E3]
-	GetHandleVerifier [0x00007FF682B8422D+3490733]
-	GetHandleVerifier [0x00007FF682B9BA13+3586963]
-	GetHandleVerifier [0x00007FF682B9144D+3544525]
-	GetHandleVerifier [0x00007FF6828FC9AA+838442]
-	(No symbol) [0x00007FF6827AD01F]
-	(No symbol) [0x00007FF6827A95E4]
-	(No symbol) [0x00007FF6827A9786]
-	(No symbol) [0x00007FF682798CB9]
-	BaseThreadInitThunk [0x00007FFCE20A259D+29]
-	RtlUserThreadStart [0x00007FFCE364AF38+40]
-
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
+[ ERROR ] Calling method 'end_keyword' of listener 'RobotStackTracer' failed: UnicodeEncodeError: 'charmap' codec can't encode characters in position 1617-1618: character maps to <undefined>
 [ WARN ] Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.
 C:\Users\Bui Nguyen Minh Quan\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py:1064: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lab.connect247.vn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/1.26.x/advanced-usage.html#ssl-warnings
   warnings.warn(

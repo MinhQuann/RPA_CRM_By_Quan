@@ -44,7 +44,8 @@ How many calls currently and how long does the Popup tab display
         ...    0
         ...    ${RANDOMPHONE}
         Wait For Element To Appear Tab    ${ELEMENT_CLASS}    ${extension}    ${RANDOMPHONE}
-        Sleep    3s
+        Wait For Element To Appear Component Contact    ${Component_Contact}
+        Sleep    2s
         RPACallAPI_Finesse
         ...    ${LINKEDID RANDOM}
         ...    ${extension}
@@ -98,24 +99,31 @@ How Many User Login And Call API_OPEN
     # ...    //div[@class='ant-empty-description']/p[text()='Hiện chưa có cuộc gọi']
     # ...    timeout=30s
     Log To Console    Login Success with extension: ${email}
+    Sleep    2s
     How many calls currently and how long does the Popup tab display    ${extension}    ${callcurrent}
 
 Wait For Element To Appear Tab
     [Arguments]    ${locator}    ${extensions}    ${Phone}
     ${start_time}=    Get Current Time
-    Run Keyword And Return Status   RPA.Browser.Selenium.Wait Until Element Is Visible    ${locator}    timeout=20s
-    ${element_visible}=    Run Keyword And Return Status    RPA.Browser.Selenium.Wait Until Element Is Visible    ${locator}    timeout=0s
+    Run Keyword And Continue On Failure
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible
+    ...    ${locator}
+    ...    timeout=20s
     ${end_time}=    Get Current Time
+    RPA.Browser.Selenium.Capture Page Screenshot
     ${duration}=    Measure Elapsed Time    ${start_time}    ${end_time}
-
     Log To Console    Thời gian xuất hiện tab: ${duration} giây | Extension: ${extensions} | Số ĐT: ${Phone}
     Log    Thời gian xuất hiện tab: ${duration} giây | Extension: ${extensions} | Số ĐT: ${Phone}
 
 Wait For Element To Appear Component Contact
     [Arguments]    ${locator}
     ${start_time}=    Get Current Time
-    Run Keyword And Ignore Error    RPA.Browser.Selenium.Wait Until Element Is Visible    ${locator}    timeout=20s
+    Run Keyword And Continue On Failure
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible
+    ...    ${locator}
+    ...    timeout=20s
     ${end_time}=    Get Current Time
+    RPA.Browser.Selenium.Capture Page Screenshot
     ${duration}=    Measure Elapsed Time    ${start_time}    ${end_time}
     Log To Console    Thời gian xuất hiện tab: ${duration} giây
     Log    Thời gian xuất hiện tab: ${duration} giây
