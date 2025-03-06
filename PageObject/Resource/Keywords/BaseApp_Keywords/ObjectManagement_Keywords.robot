@@ -55,7 +55,6 @@ Verify the created group shows up successfully in Object Management and SideBar
     ${is_existing}=    Run Keyword And Return Status    List Should Contain Value    ${texts}    ${GroupName}
      Run Keyword Unless    ${is_existing}   
     ...     Fail   Group không hiển thị trên SideBar
-    RPA.Browser.Selenium.Close Browser 
 
 
 
@@ -64,9 +63,11 @@ Verify adding a group fails when the group name field is empty
     ${error_message}    Get Text Value By Xpath    ${error_message_Noti_InputValue}
     Log    ${error_message}
     Run Keyword If    '${error_message}' != 'Please input group name!'    Fail    Error message không hiển thị khi không nhập group name
-    RPA.Browser.Selenium.Close Browser 
+    RPA.Browser.Selenium.Click Element    ${btnCloseGroup}
+
 Verify group hiding is successful with group having no objects
     [Arguments]    ${GroupName_Hide_NoObject}
+    Sleep     2s
     RPA.Browser.Selenium.Wait Until Element Is Visible    (//img[@style='width: 15px; margin-left: 12px;'])[4]    timeout=3s
     RPA.Browser.Selenium.Click Element    (//img[@style='width: 15px; margin-left: 12px;'])[4]
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${Object}     timeout=3s
@@ -86,12 +87,13 @@ Verify group hiding is successful with group having no objects
     Log To Console    message: ${texts}
     Log To Console    message: ${texts}
     ${is_existing}=    Run Keyword And Return Status    List Should Not Contain Value    ${texts}    ${GroupName_Hide_NoObject}
-    RPA.Browser.Selenium.Close Browser 
+
 
 
 Verify hide groups successfully with groups that already have objects
     [Arguments]    ${GroupName_Hide}
-    RPA.Browser.Selenium.Wait Until Element Is Visible    (//img[@style='width: 15px; margin-left: 12px;'])[1]    timeout=3s
+    RPA.Browser.Selenium.Reload Page
+    RPA.Browser.Selenium.Wait Until Element Is Visible    (//img[@style='width: 15px; margin-left: 12px;'])[1]    timeout=4s
     RPA.Browser.Selenium.Click Element    (//img[@style='width: 15px; margin-left: 12px;'])[1]
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${Object}    timeout=3s
     RPA.Browser.Selenium.Click Element    ${Object}
@@ -109,8 +111,7 @@ Verify hide groups successfully with groups that already have objects
     END
     Log To Console    message: ${texts}
     ${is_existing}=    Run Keyword And Return Status    List Should Not Contain Value    ${texts}    ${GroupName_Hide}
-    Run Keyword Unless    ${is_existing}    Fail    Group đã ẩn nhưng vẫn hiện ra ở SideBar
-     RPA.Browser.Selenium.Close Browser    
+    Run Keyword Unless    ${is_existing}    Fail    Group đã ẩn nhưng vẫn hiện ra ở SideBar 
     #Random CLick Hide Button
     # RPA.Browser.Selenium.Wait Until Element Is Visible    ${HideBtn}    timeout=10s
     # ${image_elements}    RPA.Browser.Selenium.Get WebElements    ${HideBtn}
@@ -124,6 +125,7 @@ Verify hide groups successfully with groups that already have objects
 Verify Successfully unhide groups with groups that do not have objects
 
     [Arguments]    ${GroupName_Unhide_NoObject}
+    Sleep     2s
     RPA.Browser.Selenium.Wait Until Element Is Visible    (//img[@style='width: 15px; margin-left: 12px;'])[4]    timeout=3s
     RPA.Browser.Selenium.Click Element    (//img[@style='width: 15px; margin-left: 12px;'])[4]
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${Object}     timeout=3s
@@ -144,11 +146,11 @@ Verify Successfully unhide groups with groups that do not have objects
     Log To Console    message: ${texts}
     ${is_existing}=    Run Keyword And Return Status    List Should Contain Value    ${texts}    ${GroupName_Unhide_NoObject}
     Run Keyword Unless    ${is_existing}    Fail    Group không hiển thị trên SideBar
-    RPA.Browser.Selenium.Close Browser
+    RPA.Browser.Selenium.Click Element   ${Object}
     
 Verify Successfully unhide groups with groups that have objects
     [Arguments]    ${GroupName_Unhide}
-    RPA.Browser.Selenium.Wait Until Element Is Visible    (//img[@style='width: 15px; margin-left: 12px;'])[1]    timeout=3s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    (//img[@style='width: 15px; margin-left: 12px;'])[1]    timeout=4s
     RPA.Browser.Selenium.Click Element    (//img[@style='width: 15px; margin-left: 12px;'])[1]
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${Object}    timeout=3s
     RPA.Browser.Selenium.Click Element    ${Object}
@@ -166,10 +168,11 @@ Verify Successfully unhide groups with groups that have objects
     END
     Log To Console    message: ${texts}
     ${is_existing}=    Run Keyword And Return Status    List Should Contain Value    ${texts}    ${GroupName_Unhide}
-    RPA.Browser.Selenium.Close Browser  
+    RPA.Browser.Selenium.Click Element   ${Object}
 
 Verify Delete group with group having no objects
     [Arguments]    ${GroupName_Delete}
+    Sleep     2s
     RPA.Browser.Selenium.Wait Until Element Is Visible   //div[@data-rbd-drag-handle-draggable-id='DeleteGroup']/following-sibling::img      timeout=10s    
     RPA.Browser.Selenium.Click Element        //div[@data-rbd-drag-handle-draggable-id='DeleteGroup']/following-sibling::img
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${confirmDelbtn}    timeout=3s
@@ -191,4 +194,3 @@ Verify Delete group with group having no objects
     Log To Console    message: ${texts}
     ${is_existing}=    Run Keyword And Return Status    List Should Not Contain Value    ${texts}    ${GroupName_Delete}
     Run Keyword Unless    ${is_existing}    Fail    Group vẫn hiển thị trên SideBar sau khi xóa
-    RPA.Browser.Selenium.Close Browser

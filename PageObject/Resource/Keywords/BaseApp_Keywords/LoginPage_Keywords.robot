@@ -1,18 +1,22 @@
 *** Settings ***
 Library     SeleniumLibrary
 Library     RPA.Browser.Selenium
+Library    RPA.Desktop
 Resource    ../../../../PageObject/Resource/Locators/BaseApp_Locators/LoginPage_Locators.robot
 Resource    ../../Keywords/Common_keywords.robot
 
 
 *** Keywords ***
 Open Login CRM
-    [Arguments]    ${url}
+    [Arguments]    ${url}    ${email_test_auto}    ${pwd_test_auto}
     RPA.Browser.Selenium.Open Browser    ${url}    chrome
     RPA.Browser.Selenium.Maximize Browser Window
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=20s
     RPA.Browser.Selenium.Click Element    ${BtnLoginOutSide}
+    Login With Credentials    ${email_test_auto}    ${pwd_test_auto}
+    Click Login Button
 
+    
 Login With Credentials
     [Arguments]    ${username}    ${password}
     RPA.Browser.Selenium.Input Text    ${EmaiLogin}    ${username}
