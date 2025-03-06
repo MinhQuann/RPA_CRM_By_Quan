@@ -27,35 +27,35 @@ Verify Successful Login
     RPA.Browser.Selenium.Capture Page Screenshot
 
 Verify Unsuccessful Login with wrong username
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail}    timeout=20s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail}    timeout=3s
     RPA.Browser.Selenium.Page Should Contain Element    ${Noti_Fail}
     ${Noti_Fail}=    Get Text Value By Xpath    ${Noti_Fail}
     Should Be Equal As Strings    ${Noti_Fail}    ${Noti_text_Fail}
     RPA.Browser.Selenium.Capture Page Screenshot
 
 Verify Unsuccessful Login with wrong password
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail}    timeout=20s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail}    timeout=3s
     RPA.Browser.Selenium.Page Should Contain Element    ${Noti_Fail}
     ${Noti_Fail}=    Get Text Value By Xpath    ${Noti_Fail}
     Should Be Equal As Strings    ${Noti_Fail}    ${Noti_text_Fail}
     RPA.Browser.Selenium.Capture Page Screenshot
 
 Verify Unsuccessful Login with wrong username and password
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail}    timeout=20s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail}    timeout=3s
     RPA.Browser.Selenium.Page Should Contain Element    ${Noti_Fail}
     ${Noti_Fail}=    Get Text Value By Xpath    ${Noti_Fail}
     Should Be Equal As Strings    ${Noti_Fail}    ${Noti_text_Fail}
     RPA.Browser.Selenium.Capture Page Screenshot
 
 Verify Unsuccessful Login with empty username
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail_UserName}    timeout=20s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail_UserName}    timeout=3s
     RPA.Browser.Selenium.Page Should Contain Element    ${Noti_Fail_UserName}
     ${Noti_text_fail_Username}=    Get Text Value By Xpath    ${Noti_Fail_UserName}
     Should Be Equal As Strings    ${Noti_text_Fail_with_no_Username}    ${Noti_text_fail_Username}
     RPA.Browser.Selenium.Capture Page Screenshot
 
 Verify Unsuccessful Login with empty password
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail_UserName}    timeout=20s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Noti_Fail_UserName}    timeout=3s
     RPA.Browser.Selenium.Page Should Contain Element    ${Noti_Fail_UserName}
     ${Noti_Fail_PWD}=    Get Text Value By Xpath    ${Noti_Fail_UserName}
     Should Be Equal As Strings    ${Noti_Fail_PWD}    ${Noti_text_fail_with_no_pwd}

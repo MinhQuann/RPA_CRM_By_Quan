@@ -1,22 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 6.1.1 (Python 3.12.8 on win32)" generated="20250221 16:17:56.278" rpa="false" schemaversion="4">
+<robot generator="Robot 7.2.2 (Python 3.12.8 on win32)" generated="2025-03-05T20:23:14.597223" rpa="false" schemaversion="5">
 <suite id="s1" name="Robot Interactive Console" source="c:\Users\Bui Nguyen Minh Quan\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot">
 <test id="s1-t1" name="Default Task/Test" line="5">
-<kw name="Interpreter Main Loop" library="MainLoop">
-<kw name="RPACallAPI_Finesse">
-<arg>2221212</arg>
-<arg>99</arg>
-<arg>RINGING</arg>
-<arg>1</arg>
-<arg>0908776552</arg>
-<msg timestamp="20250221 16:17:57.035" level="FAIL">No keyword with name 'RPACallAPI_Finesse' found.</msg>
-<status status="FAIL" starttime="20250221 16:17:57.034" endtime="20250221 16:17:57.035"/>
+<kw name="Interpreter Main Loop" owner="MainLoop">
+<status status="PASS" start="2025-03-05T20:23:14.792289" elapsed="8.222180"/>
 </kw>
-<status status="PASS" starttime="20250221 16:17:56.342" endtime="20250221 16:17:59.616"/>
-</kw>
-<status status="PASS" starttime="20250221 16:17:56.341" endtime="20250221 16:17:59.616"/>
+<status status="PASS" start="2025-03-05T20:23:14.789672" elapsed="8.225808"/>
 </test>
-<status status="PASS" starttime="20250221 16:17:56.281" endtime="20250221 16:17:59.618"/>
+<status status="PASS" start="2025-03-05T20:23:14.605676" elapsed="8.411977"/>
 </suite>
 <statistics>
 <total>
@@ -25,9 +16,10 @@
 <tag>
 </tag>
 <suite>
-<stat pass="1" fail="0" skip="0" id="s1" name="Robot Interactive Console">Robot Interactive Console</stat>
+<stat name="Robot Interactive Console" id="s1" pass="1" fail="0" skip="0">Robot Interactive Console</stat>
 </suite>
 </statistics>
 <errors>
+<msg time="2025-03-05T20:23:14.568456" level="WARN">Error in file 'c:\Users\Bui Nguyen Minh Quan\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot' on line 4: Singular section headers like '*** Test Case ***' are deprecated. Use plural format like '*** Test Cases ***' instead.</msg>
 </errors>
 </robot>

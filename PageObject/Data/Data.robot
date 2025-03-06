@@ -1,7 +1,8 @@
 *** Variables ***
-${email_test_auto}                    autotest@basebs.com
-${pwd_test_auto}                      12345678x@X
+${email_test_auto}          autotest@basebs.com
+${pwd_test_auto}            12345678x@X
 
+${urlLabSettings}           https://lab.connect247.vn/ucrm-ver3/settings
 ${urlCTI}                   https://lab.connect247.vn/ucrm-cti/call-center
 
 ${urlACFC_lab}              https://lab.connect247.vn/ucrm-ver3/objects/obj_ticket_00000001/default-view

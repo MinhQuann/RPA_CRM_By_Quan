@@ -133,4 +133,3 @@ Open Consolidated View by
     RPA.Browser.Selenium.Go To    https://lab.connect247.vn/ucrm-ver3/consolidated-view/obj_ticket_00000001/${_ID}
 
 
-
