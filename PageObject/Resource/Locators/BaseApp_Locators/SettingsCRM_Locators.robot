@@ -33,3 +33,8 @@ ${Consolidatedview} =       id:ucrm_setting_5_0
 #SideBar
 ${Object}        //*[@id="root"]/section/section/aside/div/div[1]/ul/li/ul/li[2]
 ${Object_Menu}    //ul[@class='ant-menu ant-menu-sub ant-menu-vertical']/li
+
+
+#Ngôn Ngữ
+${selectLang}    //img[@style='width: 2.8rem; height: 1.8rem; object-fit: cover;']
+${ENG}    //div[contains(text(), 'English')]

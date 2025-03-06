@@ -7,7 +7,7 @@ ${DIVGroup}                     //div[@data-rbd-droppable-id='board']/div
 ${DIVGroup_BK}    //div[@data-rbd-droppable-id='board']
 ${HideBtn}                       //img[@style='width: 15px; margin-left: 12px;']
 ${DeleteBtn}                     //img[@style='width: 15px; margin-left: 12px;']
-${confirmDelbtn}    //button[@type='submit' and .//span[text()='Delete']]
+${confirmDelbtn}                //button[@type='submit' and .//span[text()='Delete']]
 
 
     

@@ -29,7 +29,7 @@ Click AssignmentRule
     RPA.Browser.Selenium.Click Element    ${AssignmentRule}
 
 Click ObjectManagement
-    RPA.Browser.Selenium.Wait Until Element Is Visible    locator=${ObjectManagement}    timeout=10s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    locator=${ObjectManagement}    timeout=20s
     RPA.Browser.Selenium.Click Element    ${ObjectManagement}
 
 Click Object&Layout
@@ -93,6 +93,11 @@ Click Consolidatedview
     RPA.Browser.Selenium.Click Element    ${Consolidatedview}
 
 Click Object SideBar
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Object}    timeout=10s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${Object}    timeout=20s
     RPA.Browser.Selenium.Click Element    ${Object}
 
+Change to English
+    RPA.Browser.Selenium.Wait Until Element Is Visible    locator=${selectLang}    timeout=20s
+    RPA.Browser.Selenium.Click Element    ${selectLang}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    locator=${ENG}    timeout=20s
+    RPA.Browser.Selenium.Click Element    ${ENG}
