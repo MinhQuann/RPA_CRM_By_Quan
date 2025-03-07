@@ -29,7 +29,7 @@ Click AssignmentRule
     RPA.Browser.Selenium.Click Element    ${AssignmentRule}
 
 Click ObjectManagement
-    RPA.Browser.Selenium.Wait Until Element Is Visible    locator=${ObjectManagement}    timeout=20s
+    RPA.Browser.Selenium.Wait Until Element Is Visible    locator=${ObjectManagement}    timeout=30s
     RPA.Browser.Selenium.Click Element    ${ObjectManagement}
 
 Click Object&Layout

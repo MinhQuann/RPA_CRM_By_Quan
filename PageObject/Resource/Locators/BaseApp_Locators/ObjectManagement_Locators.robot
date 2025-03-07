@@ -11,21 +11,24 @@ ${DeleteBtn}                     //img[@style='width: 15px; margin-left: 12px;']
 ${confirmDelbtn}                //button[@type='submit' and .//span[text()='Delete']]
 
 
-    
 
+
+    
 # Add Object
-${CreateNewOBj4thGroup}         //*[@id="root"]/section/section/section/main/div/div[3]/div/div[4]/div[2]/div[1]/button
-${CreateObjectfrom1stGroup}     //*[@id="root"]/section/section/section/main/div/div[3]/div/div[1]/div[2]/div[2]
-${CreateObjectfrom2ndGroup}     //*[@id="root"]/section/section/section/main/div/div[3]/div/div[2]/div[2]/div[2]
-${CreateObjectfrom3rdGroup}     ${EMPTY}
-${CreateObjectfrom4thGroup}     //*[@id="root"]/section/section/section/main/div/div[3]/div/div[4]/div[2]/div[2]
 ${objName}                      id:basic_objectName
+${ValueObjectName}              //input[@id='basic_objectName']
 ${LabelIDName1}                 id:basic_labelIDName
 ${Prefix1}                      id:basic_prefix
 ${StartSequence1}               id:basic_startSequence
 ${SaveLog}                      (//*[@id="basic"]/div[9]/label/span[1]/input)[1]
-${btnSaveObject}                (//*[@id="basic"]/div[10]/button[1])[1]
+${ObjectID}                     id:basic_custom_id
+${ChooseGroup}                  (id:basic_group)[2]
+${TitleValueObject}            //span[@class='ant-select-selection-item']
+${btnSaveObject}                (//button[span[text()='Save']])[2]
 ${btnCloseObject}               (//*[@id="basic"]/div[10]/button[2])[1]
+
+    
+${AddObject1st}        (//div[contains(text(),'Add object') and ./img[contains(@src,'plus-black')]])[1]
 
 
 

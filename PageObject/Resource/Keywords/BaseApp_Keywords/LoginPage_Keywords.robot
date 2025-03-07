@@ -1,7 +1,6 @@
 *** Settings ***
 Library     SeleniumLibrary
 Library     RPA.Browser.Selenium
-Library    RPA.Desktop
 Resource    ../../../../PageObject/Resource/Locators/BaseApp_Locators/LoginPage_Locators.robot
 Resource    ../../Keywords/Common_keywords.robot
 
