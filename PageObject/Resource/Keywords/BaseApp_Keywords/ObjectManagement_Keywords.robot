@@ -38,12 +38,302 @@ Add Object with Object name to Group 1st
     Get Value    ${ValueObjectName} 
 
     RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+Add Object with object name to Group 1st that Turn on Embed iframe
+    [Arguments]    ${ObjectName}     ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    Validate Object ID Auto Generated After Adding Object
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    Sleep     2s
+    Get Title of Group    ${TitleValueObject}
+    Get Value    ${ValueObjectName}
+    Validate Iframe ON/OFF
+    RPA.Browser.Selenium.Input Text    ${IFRAMEinPut}    https://www.youtube.com/
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
 
+Add Object with object name to group 1st that Turn on Share To
+    [Arguments]    ${ObjectName}     ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    Validate Object ID Auto Generated After Adding Object
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    Sleep     2s
+    Get Title of Group    ${TitleValueObject}
+    Get Value    ${ValueObjectName}
+    Validate Share To ON/OFF
+    Validate Iframe ON/OFF
+    RPA.Browser.Selenium.Click Element    ${IFRAMEisON}
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+
+
+Add Object with object name to group 1st that Turn on SaveLog
+    [Arguments]    ${ObjectName}     ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    Validate Object ID Auto Generated After Adding Object
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    Sleep     2s
+    Get Title of Group    ${TitleValueObject}
+    Get Value    ${ValueObjectName}
+    Validate Iframe ON/OFF
+    Validate SaveLog ON/OFF
+    RPA.Browser.Selenium.Click Element    ${IFRAMEisON}
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+
+Add Object with object name to group 1st that Turn on SaveLog and Change "DeleteAfter"
+    [Arguments]    ${ObjectName}     ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    Validate Object ID Auto Generated After Adding Object
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    Sleep     2s
+    Get Title of Group    ${TitleValueObject}
+    Get Value    ${ValueObjectName}
+    Validate SaveLog ON/OFF
+    RPA.Browser.Selenium.Click Element    (//input[@type='number' and contains(@class,'ant-input')])[2]
+    RPA.Browser.Selenium.Press Keys      (//input[@type='number' and contains(@class,'ant-input')])[2]    CTRL+A
+    RPA.Browser.Selenium.Press Keys       (//input[@type='number' and contains(@class,'ant-input')])[2]     BACKSPACE
+    RPA.Browser.Selenium.Press Keys       (//input[@type='number' and contains(@class,'ant-input')])[2]     BACKSPACE    
+    RPA.Browser.Selenium.Input Text    (//input[@type='number' and contains(@class,'ant-input')])[2]    20
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+
+Add Object with object name to group 1st that Turn on Embed iframe, Share To, SaveLog
+    [Arguments]    ${ObjectName}     ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    Validate Object ID Auto Generated After Adding Object
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    Sleep     2s
+    Get Title of Group    ${TitleValueObject}
+    Get Value    ${ValueObjectName}
+    Validate Iframe ON/OFF
+    RPA.Browser.Selenium.Input Text    ${IFRAMEinPut}    https://www.youtube.com/
+    Validate SaveLog ON/OFF
+    Validate Share to On/OFF
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+Add Object with Object Name empty to group 1st
+    [Arguments]    ${ObjectName}    ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+
+Add Object with Object ID empty to group 1st
+    [Arguments]    ${ObjectName}    ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    RPA.Browser.Selenium.Click Element       //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    CTRL+A
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Press Keys    //input[@type='text' and @id='basic_custom_id' and @maxlength='40' and contains(@class, 'ant-input')]    BACKSPACE
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+
+
+Add Object with Prefix empty to group 1st
+    [Arguments]    ${ObjectName}    ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+    ${status_input_prefix}=    Run Keyword And Return Status    RPA.Browser.Selenium.Element Should Be Visible    ${error_message_Noti_InputPrefix}
+    IF    ${status_input_prefix}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+    END
+
+Add Object with Start Sequence empty to group 1st
+    [Arguments]    ${ObjectName}    ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+    ${status_input_startSequence}=    Run Keyword And Return Status    RPA.Browser.Selenium.Element Should Be Visible    ${error_message_Noti_InputStartSequence}
+    IF    ${status_input_startSequence}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+    END
+
+Add Object with Object Name exists to group 1st
+    [Arguments]    ${ObjectName}    ${LabelIDName}    ${Prefix}    ${StartSequence}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    RPA.Browser.Selenium.Input Text    ${LabelIDName1}    ${LabelIDName}
+    RPA.Browser.Selenium.Input Text    ${Prefix1}    ${Prefix}
+    RPA.Browser.Selenium.Input Text    ${StartSequence1}    ${StartSequence}
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${error_message_Noti_InputObjectNameExist}       timeout=5s
+    ${status_input_objectName}=    Run Keyword And Return Status    RPA.Browser.Selenium.Element Should Be Visible    ${error_message_Noti_InputObjectNameExist}
+    IF    ${status_input_objectName}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+    END
+
+Validate Object Name Error Messages
+    ${overall_status}=    Set Variable    ${True}
+
+    ${status_input_ID}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible
+    ...    xpath=//div[contains(@class,'ant-form-item-explain-error') and text()='Please input object ID!']    timeout=5s
+    IF    ${status_input_ID}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+    ${status_custom_id_error}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible    xpath=//div[contains(@class,'ant-form-item-explain-error') and text()="Validation error on field 'custom_id'"]    timeout=5s
+    IF    ${status_custom_id_error}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+
+Validate Iframe ON/OFF
+    ${overall_status}=    Set Variable    ${True}
+
+    ${status_iframe_off}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible    ${IFRAMEisOFF}    timeout=3s
+    IF    ${status_iframe_off}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${status_input_not_visible}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Element Should Not Be Visible    ${IFRAMEinPut}
+    IF    ${status_input_not_visible}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${status_click}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Click Element    ${IFRAMEisOFF}
+    IF    ${status_click}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${status_iframe_on_visible}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible    ${IFRAMEisON}    timeout=3s
+    IF    ${status_iframe_on_visible}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${status_input_visible}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible    ${IFRAMEinPut}    timeout=3s
+    IF    ${status_input_visible}==False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+Validate Share to On/OFF
+    ${overall_status}=    Set Variable    ${True}
+
+    ${status}=    Run Keyword And Return Status    
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible    ${ShareToisOFF}    timeout=5s
+    IF    ${status} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${visible_ON}=    Run Keyword And Return Status    
+    ...    RPA.Browser.Selenium.Element Should Not Be Visible    ${ShareToisON}
+    IF    ${visible_ON} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${click_status}=    Run Keyword And Return Status    
+    ...    RPA.Browser.Selenium.Click Element    ${ShareToisOFF}
+    IF    ${click_status} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${visible_ON_afterClick}=    Run Keyword And Return Status    
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible    ${ShareToisON}    timeout=3s
+    IF    ${visible_ON_afterClick} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+
+Validate SaveLog ON/OFF
+    ${overall_status}=    Set Variable    ${True}
+
+    ${status}=    Run Keyword And Return Status
+    ...   RPA.Browser.Selenium.Wait Until Element Is Visible    ${SaveLogisOFF}    timeout=3s
+    IF    ${status} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${visible_ON}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Element Should Not Be Visible    ${SaveLogisON}
+    IF    ${visible_ON} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${visible_DeleteAfter}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Element Should Not Be Visible    ${DeleteAfter}
+    IF    ${visible_DeleteAfter} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${click_status}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Click Element    ${SaveLogisOFF}
+    IF    ${click_status} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${visible_DeleteAfter_AfterClick}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible    ${DeleteAfter}    timeout=3s
+    IF    ${visible_DeleteAfter_AfterClick} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
+
+    ${visible_SaveLogisOFF}=    Run Keyword And Return Status
+    ...    RPA.Browser.Selenium.Wait Until Element Is Visible    ${SaveLogisOFF}    timeout=3s
+    IF    ${visible_SaveLogisOFF} == False
+        RPA.Browser.Selenium.Capture Page Screenshot
+        ${overall_status}=    Set Variable    ${False}
+    END
     
-
-Click hide group
-    RPA.Browser.Selenium.Wait Until Element Is Visible    ${DIVGroup}    timeout=3s
-
 Verify the created group shows up successfully in Object Management and SideBar
     [Arguments]    ${GroupName}
     Sleep     5s
@@ -286,7 +576,6 @@ Get Value
     
 Verify successfully added object to specified group
     Validate Object Exists In Specified Group    ${Title_GroupName}    ${Value_GroupName}
-
 # Get All Groups and Objects As Table
     # ${result_table}=    Create List
     # RPA.Browser.Selenium.Wait Until Element Is Visible    //div[@data-rbd-droppable-id and not(@data-rbd-droppable-id='board')]   timeout=50s    
@@ -315,55 +604,27 @@ Verify successfully added object to specified group
     # RETURN    ${result_table}
 Get All Groups And Objects As Table
     ${result_table}=    Create List
-    ${group_containers}=    RPA.Browser.Selenium.Get WebElements    //div[@data-rbd-droppable-id and not(@data-rbd-droppable-id='board')]
+    ${group_containers}=    RPA.Browser.Selenium.Get WebElements  //div[@data-rbd-droppable-id and not(@data-rbd-droppable-id='board')]
 
+    ${index}=    Set Variable    1
     FOR    ${container}    IN    @{group_containers}
         ${group_name}=    RPA.Browser.Selenium.Get Element Attribute    ${container}    data-rbd-droppable-id
-
-        # XPath lấy trực tiếp từ container xuống object (KHÔNG dùng Javascript)
         ${object_elements}=    RPA.Browser.Selenium.Get WebElements
-        ...    xpath=.//a[@data-rbd-drag-handle-context-id='0']//span[contains(@class,'ant-typography-ellipsis-single-line')]
+        ...    (//div[@data-rbd-droppable-id and not(@data-rbd-droppable-id='board')])[${index}]//a[@data-rbd-drag-handle-context-id='0']//span[contains(@class,'ant-typography-ellipsis-single-line')]
 
         ${objects}=    Create List
         FOR    ${element}    IN    @{object_elements}
             ${object_name}=    RPA.Browser.Selenium.Get Text    ${element}
             Append To List    ${objects}    ${object_name}
         END
-
         ${row}=    Create Dictionary    group_name=${group_name}    objects=${objects}
         Append To List    ${result_table}    ${row}
+
+        ${index}=    Evaluate    ${index}+1
     END
 
     Log To Console    ${result_table}
     RETURN    ${result_table}
- 
-         # ${DIV_GROUP_test}    Set Variable    //div[@data-rbd-droppable-id]
-    # ${GROUP_NAME_test}    Set Variable    //div[@role='button' and @data-rbd-drag-handle-draggable-id]
-    # ${OBJECT_Name_test}    Set Variable    //div[@data-rbd-droppable-id]//a[@data-rbd-drag-handle-context-id='0']//span[@class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"]
-    # ${value}    RPA.Browser.Selenium.Get WebElements    locator=${OBJECT_Name_test} 
-    # ${tets}    RPA.Browser.Selenium.Get Text    ${GROUP_NAME_test}
-    # Log To Console    message: ${tets}
-    # ${result_table}=    Create List
-    # ${GROUP_NAME_test}    Set Variable    //div[@role='button' and @data-rbd-drag-handle-draggable-id]
-    # ${OBJECT_Name_test}    Set Variable    //div[@data-rbd-droppable-id]//a[@data-rbd-drag-handle-context-id='0']//span[@class="ant-typography ant-typography-ellipsis ant-typography-single-line ant-typography-ellipsis-single-line"]
-    # # Lấy tất cả group elements
-    # RPA.Browser.Selenium.Wait Until Element Is Visible    ${OBJECT_Name_test}    timeout=10s
-    # ${group_elements}=    RPA.Browser.Selenium.Get WebElements    ${OBJECT_Name_test}
-    # ${group_elements_count}=    Get Length    ${group_elements}
-    # ${group_name}=    RPA.Browser.Selenium.Get WebElements    ${GROUP_NAME_test}
-    # ${group_name_count}=    Get Length    ${group_name}
-    # Log To Console    message: ${group_name_count}
-    # Log To Console    message: ${group_name}
-    # Log To Console    message: ${group_elements_count}
-    # Log To Console    message: ${group_elements}
-    # FOR    ${group_element}    IN    @{group_elements}
-    #     ${text}=    RPA.Browser.Selenium.Get Text    ${group_element}
-    #     Log To Console    message: ${text}
-    #     FOR ${group_name}    IN    @{group_name}
-    #     ${group_name_text}=    RPA.Browser.Selenium.Get Text    ${group_name}
-    #     Log To Console    message: ${group_name_text}
-    # END
-
 Validate Object Exists In Specified Group
     [Arguments]    ${expected_group_name}    ${expected_object_name}
 
@@ -376,12 +637,14 @@ Validate Object Exists In Specified Group
             ${found_dict}=    Set Variable    ${row}
             Exit For Loop
         END
+        Log to Console   ${current_group}
     END
-    
     Run Keyword If    $found_dict is None    Fail    Group '${expected_group_name}' not found on table
-    
     ${objects}=    Get From Dictionary    ${found_dict}    objects
+
     ${object_exists}=    Run Keyword And Return Status    List Should Contain Value    ${objects}    ${expected_object_name}
     
     Run Keyword If    not ${object_exists}    Fail    Object '${expected_object_name}' not found in group '${expected_group_name}'
     Log To Console    Object: '${expected_object_name}' Nằm trong Group: '${expected_group_name}'.
+
+
