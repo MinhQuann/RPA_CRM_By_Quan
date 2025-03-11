@@ -6,7 +6,6 @@ Resource    ../../../../PageObject/Resource/Locators/BaseApp_Locators/ObjectMana
 Resource    ../../../../PageObject/Resource/Locators/BaseApp_Locators/SettingsCRM_Locators.robot
 Resource    ../../Keywords/Common_keywords.robot
 
-
 *** Keywords ***
 Add Group with group name
     [Arguments]    ${GroupName}
@@ -188,6 +187,7 @@ Add Object with Start Sequence empty to group 1st
     END
 
 Add Object with Object Name exists to group 1st
+
     [Arguments]    ${ObjectName}    ${LabelIDName}    ${Prefix}    ${StartSequence}
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
     RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
@@ -200,10 +200,13 @@ Add Object with Object Name exists to group 1st
     IF    ${status_input_objectName}==False
         RPA.Browser.Selenium.Capture Page Screenshot
     END
-
+Edit Object Name
+    [Arguments]    ${ObjectName}
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${objName}    timeout=4s
+    RPA.Browser.Selenium.Input Text    ${objName}    ${ObjectName}
+    RPA.Browser.Selenium.Click Element    (//button[span[text()='Save']])[1]
 Validate Object Name Error Messages
     ${overall_status}=    Set Variable    ${True}
-
     ${status_input_ID}=    Run Keyword And Return Status
     ...    RPA.Browser.Selenium.Wait Until Element Is Visible
     ...    xpath=//div[contains(@class,'ant-form-item-explain-error') and text()='Please input object ID!']    timeout=5s
@@ -576,32 +579,6 @@ Get Value
     
 Verify successfully added object to specified group
     Validate Object Exists In Specified Group    ${Title_GroupName}    ${Value_GroupName}
-# Get All Groups and Objects As Table
-    # ${result_table}=    Create List
-    # RPA.Browser.Selenium.Wait Until Element Is Visible    //div[@data-rbd-droppable-id and not(@data-rbd-droppable-id='board')]   timeout=50s    
-    # ${group_containers}=    RPA.Browser.Selenium.Get WebElements    //div[@data-rbd-droppable-id and not(@data-rbd-droppable-id='board')]
-
-    # FOR    ${container}    IN    @{group_containers}
-    #     ${group_name}=    RPA.Browser.Selenium.Get Element Attribute    ${container}    data-rbd-droppable-id
-
-    #     ${object_elements}=    RPA.Browser.Selenium.Execute Javascript
-    #     ...    return arguments[0].querySelectorAll('a[data-rbd-drag-handle-context-id="0"] span.ant-typography.ant-typography-ellipsis-single-line');
-    #     ...    ARGUMENTS    ${container}
-
-    #     ${objects}=    Create List
-    #     FOR    ${element}    IN    @{object_elements}
-    #         ${object_name}=    RPA.Browser.Selenium.Get Text    ${element}
-    #         Append To List    ${objects}    ${object_name}
-    #     END
-
-    #     ${row}=    Create Dictionary    group_name=${None}    objects=${objects}
-    #     ${group_name}=    RPA.Browser.Selenium.Get Element Attribute    ${container}    data-rbd-droppable-id
-    #     Set To Dictionary    ${row}    group_name    ${group_name}
-        
-    #     Append To List    ${result_table}    ${row}
-    # END
-    # Log To Console  Đây là table của ObjectManagment nè:  ${result_table}
-    # RETURN    ${result_table}
 Get All Groups And Objects As Table
     ${result_table}=    Create List
     ${group_containers}=    RPA.Browser.Selenium.Get WebElements  //div[@data-rbd-droppable-id and not(@data-rbd-droppable-id='board')]
@@ -622,7 +599,6 @@ Get All Groups And Objects As Table
 
         ${index}=    Evaluate    ${index}+1
     END
-
     Log To Console    ${result_table}
     RETURN    ${result_table}
 Validate Object Exists In Specified Group
@@ -643,8 +619,15 @@ Validate Object Exists In Specified Group
     ${objects}=    Get From Dictionary    ${found_dict}    objects
 
     ${object_exists}=    Run Keyword And Return Status    List Should Contain Value    ${objects}    ${expected_object_name}
-    
     Run Keyword If    not ${object_exists}    Fail    Object '${expected_object_name}' not found in group '${expected_group_name}'
     Log To Console    Object: '${expected_object_name}' Nằm trong Group: '${expected_group_name}'.
 
 
+
+Verify successful object edit with edited object name
+   
+    
+    
+    
+    
+    

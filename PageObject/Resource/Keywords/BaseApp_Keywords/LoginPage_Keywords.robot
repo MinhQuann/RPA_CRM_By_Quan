@@ -15,7 +15,13 @@ Open Login CRM
     Login With Credentials    ${email_test_auto}    ${pwd_test_auto}
     Click Login Button
 
-    
+
+Open Login CRM2
+    [Arguments]    ${url}
+    RPA.Browser.Selenium.Open Browser    ${url}    chrome
+    RPA.Browser.Selenium.Maximize Browser Window
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${BtnLoginOutSide}    timeout=20s
+    RPA.Browser.Selenium.Click Element    ${BtnLoginOutSide}
 Login With Credentials
     [Arguments]    ${username}    ${password}
     RPA.Browser.Selenium.Input Text    ${EmaiLogin}    ${username}

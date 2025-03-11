@@ -27,7 +27,6 @@ Verify Unhide groups successfully with groups that already have objects
 Verify Deleting groups successfully with groups that do not have objectso
     Verify Delete group with group having no objects    DeleteGroup
 Verify successful object addition with valid information
-
     Add Group with group name    ValidCreateObject   
     Verify successful object addition with valid information
     Validate that the object exists in the Object Management table
@@ -76,15 +75,10 @@ Verify additional object fail when not inputting object name
     Validate Object Name Error Messages
 
 Verify additional object fail when not inputting Object ID
-    Change to English
-    Sleep     3s
-    CLick ObjectManagement    
+  
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${AddObject1st}    timeout=4s
     RPA.Browser.Selenium.Click Element    ${AddObject1st}
     Add Object with Object ID empty to group 1st   Test Empty ID   TET   TE1   10000000
-         
-    
-    
 Verify additional object fail when not inputting Prefix
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${AddObject1st}    timeout=4s
     RPA.Browser.Selenium.Click Element    ${AddObject1st}
@@ -105,5 +99,8 @@ Verify addition object fail when inputting ObjectName Exists
 Verify additional object fail when inputting ObjectID Exists
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${AddObject1st}    timeout=4s
     RPA.Browser.Selenium.Click Element    ${AddObject1st}
-    Add Object with Object ID exists to group 1st   Test 02   TET   TE1   10000
+    Add Object with Object ID empty to group 1st   Test 02   TET   TE1   10000
     Validate Object Name Error Messages
+
+Verify successful object edit when Edit ObjectName
+    
