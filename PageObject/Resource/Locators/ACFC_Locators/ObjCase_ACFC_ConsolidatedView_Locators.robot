@@ -19,3 +19,6 @@ ${Expected_value_status}                    Closed
 ${Expected_Value_SLA Status_case1b_a}       Hoàn thành đúng hạn
 ${Expected_Value_SLA Status_case1b_b}       Hoàn thành trễ hạn
 ${Expected_Value_AssignTo}                  ACFC Admin
+
+# Expected Case 2a
+

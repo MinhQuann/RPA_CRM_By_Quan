@@ -375,9 +375,6 @@ Verify the created group shows up successfully in Object Management and SideBar
     ${is_existing}=    Run Keyword And Return Status    List Should Contain Value    ${texts}    ${GroupName}
      Run Keyword Unless    ${is_existing}   
     ...     Fail   Group không hiển thị trên SideBar
-
-
-
 Verify adding a group fails when the group name field is empty
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${error_message_Noti_InputValue}    timeout=3s
     ${error_message}    Get Text Value By Xpath    ${error_message_Noti_InputValue}
@@ -617,17 +614,20 @@ Validate Object Exists In Specified Group
     END
     Run Keyword If    $found_dict is None    Fail    Group '${expected_group_name}' not found on table
     ${objects}=    Get From Dictionary    ${found_dict}    objects
-
     ${object_exists}=    Run Keyword And Return Status    List Should Contain Value    ${objects}    ${expected_object_name}
     Run Keyword If    not ${object_exists}    Fail    Object '${expected_object_name}' not found in group '${expected_group_name}'
     Log To Console    Object: '${expected_object_name}' Nằm trong Group: '${expected_group_name}'.
 
-
-
 Verify successful object edit with edited object name
+    ${Actual Result}    Set Variable    ABC
+    ${Expected Result}    Set Variable    ABC
+
+    
+    
+    
    
     
     
     
     
-    
+        

@@ -34,7 +34,8 @@ Verify successful object addition to group with object
     Verify Successful object addition with group have object
     Validate that the object exists in the Object Management table
 Verify successfully added object to specified group
-    
+        Change to English
+    Click ObjectManagement
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${AddObject1st}    timeout=4s
     RPA.Browser.Selenium.Click Element    ${AddObject1st} 
     Add Object with Object name to Group 1st   Test 02   TET   TE1   10000
@@ -75,7 +76,6 @@ Verify additional object fail when not inputting object name
     Validate Object Name Error Messages
 
 Verify additional object fail when not inputting Object ID
-  
     RPA.Browser.Selenium.Wait Until Element Is Visible    ${AddObject1st}    timeout=4s
     RPA.Browser.Selenium.Click Element    ${AddObject1st}
     Add Object with Object ID empty to group 1st   Test Empty ID   TET   TE1   10000000
@@ -102,5 +102,5 @@ Verify additional object fail when inputting ObjectID Exists
     Add Object with Object ID empty to group 1st   Test 02   TET   TE1   10000
     Validate Object Name Error Messages
 
-Verify successful object edit when Edit ObjectName
+    
     

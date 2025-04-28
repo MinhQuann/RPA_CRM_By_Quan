@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.2.2 (Python 3.12.8 on win32)" generated="2025-03-09T15:27:30.943222" rpa="false" schemaversion="5">
-<suite id="s1" name="Robot Interactive Console" source="c:\Users\Bui Nguyen Minh Quan\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot">
+<robot generator="Robot 7.2.2 (Python 3.12.8 on win32)" generated="2025-04-04T12:28:55.074519" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot Interactive Console" source="c:\Users\Bui Nguyen Minh Quan\.cursor\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot">
 <test id="s1-t1" name="Default Task/Test" line="5">
 <kw name="Interpreter Main Loop" owner="MainLoop">
-<status status="PASS" start="2025-03-09T15:27:31.075301" elapsed="3.058789"/>
+<status status="PASS" start="2025-04-04T12:28:55.119402" elapsed="34.567161"/>
 </kw>
-<status status="PASS" start="2025-03-09T15:27:31.075301" elapsed="3.059785"/>
+<status status="PASS" start="2025-04-04T12:28:55.118438" elapsed="34.568125"/>
 </test>
-<status status="PASS" start="2025-03-09T15:27:30.948759" elapsed="3.186327"/>
+<status status="PASS" start="2025-04-04T12:28:55.076555" elapsed="34.612999"/>
 </suite>
 <statistics>
 <total>
@@ -20,6 +20,6 @@
 </suite>
 </statistics>
 <errors>
-<msg time="2025-03-09T15:27:30.928721" level="WARN">Error in file 'c:\Users\Bui Nguyen Minh Quan\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot' on line 4: Singular section headers like '*** Test Case ***' are deprecated. Use plural format like '*** Test Cases ***' instead.</msg>
+<msg time="2025-04-04T12:28:55.067573" level="WARN">Error in file 'c:\Users\Bui Nguyen Minh Quan\.cursor\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot' on line 4: Singular section headers like '*** Test Case ***' are deprecated. Use plural format like '*** Test Cases ***' instead.</msg>
 </errors>
 </robot>

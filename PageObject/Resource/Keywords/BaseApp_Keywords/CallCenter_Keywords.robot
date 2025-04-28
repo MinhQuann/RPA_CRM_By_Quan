@@ -131,8 +131,45 @@ Wait For Element To Appear Component Contact
 Get Current Time
     ${current_time}=    Evaluate    time.time()    modules=time
     RETURN    ${current_time}
-
 Measure Elapsed Time
     [Arguments]    ${start_time}    ${end}
     ${elapsed}=    Evaluate    (float(${end}) - float(${start_time}))
     RETURN    ${elapsed}
+
+Verify Popup displays
+    [Arguments]    ${PhoneNumberCalling_IN}
+    ${LINKEDID RANDOM}=    random_number    1    1000000000
+    RPACallAPI_CALL_C247    ${LINKEDID RANDOM}    2416    RINGING    1    ${PhoneNumberCalling_IN}    cf001a3a-c19e-4ee6-ae7b-105734db957a
+    Sleep     2s
+    RPACallAPI_CALL_C247    ${LINKEDID RANDOM}    2416    ANSWER    1    ${PhoneNumberCalling_IN}    cf001a3a-c19e-4ee6-ae7b-105734db957a
+    Sleep    2s
+    Run Keyword And Ignore Error    RPA.Browser.Selenium.Wait Until Element Is Visible    ${NewCustomerName_tabCall}    timeout=20s
+    RPACallAPI_CALL_C247     ${LINKEDID RANDOM}    2416    SUCCESS    1    ${PhoneNumberCalling_IN}    cf001a3a-c19e-4ee6-ae7b-105734db957a
+    ${Popup_Status}    Run Keyword And Return Status     RPA.Browser.Selenium.Element Should Be Visible    ${NewCustomerName_tabCall}
+    Log To Console    abc: ${Popup_Status}
+    Run Keyword If    '${Popup_Status}'=='False'    RPA.Browser.Selenium.Capture Page Screenshot
+    Run Keyword If    '${Popup_Status}'=='False'     Fail    Popup "New Customer" không hiển thị đúng sau khi call API với số: ${PhoneNumberCalling_IN}
+    Log    Popup "New Customer" đã hiển thị thành công với số điện thoại: ${PhoneNumberCalling_IN}
+
+Verify Contact Popup with NewCustomer And Agent Update Information with phone number: 
+    [Arguments]    ${PhoneNumberCalling_IN}
+    ${LINKEDID RANDOM}=    random_number    1    1000000000
+    RPACallAPI_CALL_C247    ${LINKEDID RANDOM}    2416    RINGING    1    ${PhoneNumberCalling_IN}    cf001a3a-c19e-4ee6-ae7b-105734db957a
+    Sleep    2s
+    ${NewCustomer_Text}=    Get Text Value By Xpath    ${NewCustomerName_tabCall}
+    ${is_correct}=    Run Keyword And Return Status    Should Be Equal As Strings    ${NewCustomer_Text.strip()}    New Customer
+    Run Keyword If    '${is_correct}'=='False'    RPA.Browser.Selenium.Capture Page Screenshot
+    Run Keyword If    '${is_correct}'=='False'    Fail    Giá trị lấy ra từ popup không đúng! Expected: "New Customer" nhưng thực tế nhận được là "${NewCustomer_Text}"
+    
+    #Validate Agent Update Customer Information
+
+    
+    
+
+
+
+
+
+
+
+

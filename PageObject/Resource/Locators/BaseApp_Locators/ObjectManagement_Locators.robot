@@ -31,7 +31,7 @@ ${btnCloseObject}               (//*[@id="basic"]/div[10]/button[2])[1]
     
 ${AddObject1st}        (//div[contains(text(),'Add object') and ./img[contains(@src,'plus-black')]])[1]
 
-${IFRAMEisOFF}            //button[@role='switch' and @aria-checked='false' and span[text()='OFF']]
+${IFRAMEisOFF}                //button[@role='switch' and @aria-checked='false' and span[text()='OFF']]
 ${IFRAMEisON}            //button[@role='switch' and @aria-checked='true' and span[text()='ON']]
 ${IFRAMEinPut}            //input[@id='basic_linkIframe' and @type='text']
 
@@ -50,8 +50,8 @@ ${error_message_Noti_InputValue}          //div[@class='ant-form-item-explain-er
 ${error_message_Noti_InputObjectName}          //div[contains(@class,'ant-form-item-explain-error') and contains(text(),'Please input object name')]
 ${error_message_Noti_ObjectID_1}          //div[contains(@class,'ant-form-item-explain-error') and text()='Please input object ID!']
 ${error_message_Noti_ObjectID_2}          //div[contains(@class,'ant-form-item-explain-error') and text()="Validation error on field 'custom_id'"]
-${error_message_Noti_InputPrefix}     //div[contains(@class, 'ant-form-item-explain-error') and text()='Please input prefix without special characters!']
+${error_message_Noti_InputPrefix}         //div[contains(@class, 'ant-form-item-explain-error') and text()='Please input prefix without special characters!']
 ${error_message_Noti_InputStartSequence}     //div[contains(@class, 'ant-form-item-explain-error') and text()='Please input start sequence!']
-
 ${error_message_Noti_InputObjectNameExist}     //div[contains(@class, 'ant-notification-notice-description') and text()='Object Name is duplicated']
+
 
