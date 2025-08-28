@@ -139,12 +139,12 @@ Measure Elapsed Time
 Verify Popup displays
     [Arguments]    ${PhoneNumberCalling_IN}
     ${LINKEDID RANDOM}=    random_number    1    1000000000
-    RPACallAPI_CALL_C247    ${LINKEDID RANDOM}    2416    RINGING    1    ${PhoneNumberCalling_IN}    cf001a3a-c19e-4ee6-ae7b-105734db957a
-    Sleep     2s
-    RPACallAPI_CALL_C247    ${LINKEDID RANDOM}    2416    ANSWER    1    ${PhoneNumberCalling_IN}    cf001a3a-c19e-4ee6-ae7b-105734db957a
-    Sleep    2s
+    RPACallAPI_CALL_BASECTI    ${LINKEDID RANDOM}    13004    RINGING    1    ${PhoneNumberCalling_IN}    01c04cb0-dc1c-4144-953f-e49360d31fda    
+    Sleep     20s
+    RPACallAPI_CALL_BASECTI    ${LINKEDID RANDOM}    13004    ANSWER    1    ${PhoneNumberCalling_IN}    01c04cb0-dc1c-4144-953f-e49360d31fda    
+    Sleep    20s
     Run Keyword And Ignore Error    RPA.Browser.Selenium.Wait Until Element Is Visible    ${NewCustomerName_tabCall}    timeout=20s
-    RPACallAPI_CALL_C247     ${LINKEDID RANDOM}    2416    SUCCESS    1    ${PhoneNumberCalling_IN}    cf001a3a-c19e-4ee6-ae7b-105734db957a
+    RPACallAPI_CALL_BASECTI     ${LINKEDID RANDOM}    13004    SUCCESS    1    ${PhoneNumberCalling_IN}    01c04cb0-dc1c-4144-953f-e49360d31fda   
     ${Popup_Status}    Run Keyword And Return Status     RPA.Browser.Selenium.Element Should Be Visible    ${NewCustomerName_tabCall}
     Log To Console    abc: ${Popup_Status}
     Run Keyword If    '${Popup_Status}'=='False'    RPA.Browser.Selenium.Capture Page Screenshot
@@ -154,7 +154,7 @@ Verify Popup displays
 Verify Contact Popup with NewCustomer And Agent Update Information with phone number: 
     [Arguments]    ${PhoneNumberCalling_IN}
     ${LINKEDID RANDOM}=    random_number    1    1000000000
-    RPACallAPI_CALL_C247    ${LINKEDID RANDOM}    2416    RINGING    1    ${PhoneNumberCalling_IN}    cf001a3a-c19e-4ee6-ae7b-105734db957a
+    RPACallAPI_CALL_BASECTI    ${LINKEDID RANDOM}    13004    RINGING    1    ${PhoneNumberCalling_IN}    01c04cb0-dc1c-4144-953f-e49360d31fda
     Sleep    2s
     ${NewCustomer_Text}=    Get Text Value By Xpath    ${NewCustomerName_tabCall}
     ${is_correct}=    Run Keyword And Return Status    Should Be Equal As Strings    ${NewCustomer_Text.strip()}    New Customer
@@ -162,6 +162,16 @@ Verify Contact Popup with NewCustomer And Agent Update Information with phone nu
     Run Keyword If    '${is_correct}'=='False'    Fail    Giá trị lấy ra từ popup không đúng! Expected: "New Customer" nhưng thực tế nhận được là "${NewCustomer_Text}"
     
     #Validate Agent Update Customer Information
+    Hover And Click Dropdown By ID    ${Settings}    ucrm_multiDetails_EDITRECORD
+    Clear Input Completely and Set New Value    id:fld_contact_first_name_00000001_form_interaction    Minh Quân
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${SaveContact}
+    RPA.Browser.Selenium.Click Button    ${SaveContact}
+    Sleep    5s
+
+    
+
+
+
 
     
     

@@ -15,8 +15,10 @@ Resource    ../../Data/Data_test.robot
 
 
 *** Variables ***
-${API_URL_CTI}      https://lab.connect247.vn/ucrmapi-cti/cti/call-data
-&{HEADERS_CTI}      Content-Type=application/json
+# ${API_URL_CTI}      https://lab.connect247.vn/ucrmapi-cti/cti/call-data
+# &{HEADERS_CTI}      Content-Type=application/json
+${API_URL_CTI}      https://lab.connect247.vn/ucrmapi-ver3/finesse-integration/handle-response-from-server
+&{HEADERS_CTI}      Content-Type=application/x-www-form-urlencoded
 
 ${API_URL_FIN}      https://lab.connect247.vn/ucrmapi-cti/finesse-integration/handle-response-from-server
 &{HEADERS_FIN}      Content-Type=application/x-www-form-urlencoded
@@ -78,7 +80,7 @@ RPACallAPI_CALL_C247
 
 
 RPACallAPI_CALL_BASECTI
-    [Arguments]    ${LinkedID}    ${ExtentionID}    ${CallStatus}    ${Direction}    ${PhoneNumber}  ${CompanyUID}    ${CallStartTime}   ${CallEndTime}
+    [Arguments]    ${LinkedID}    ${ExtentionID}    ${CallStatus}    ${Direction}    ${PhoneNumber}  ${CompanyUID}
     &{PAYLOADRINGING}=    Create Dictionary
     ...    LinkedID=${LinkedID}
     ...    CallPhone=${PhoneNumber}
@@ -87,15 +89,19 @@ RPACallAPI_CALL_BASECTI
     ...    Username=${ExtentionID}
     ...    ExtentionID=${ExtentionID}
     ...    InOutCall=${Direction}
-    IF    '${CallStatus}' == 'RINGING'
-       Set To Dictionary    ${PAYLOADRINGING}    CallStartTime=${CallStartTime}
+   IF    '${CallStatus}' == 'RINGING'
+        ${CallStartTime}=     Get Current Time_CRM
+        Set To Dictionary    ${PAYLOADRINGING}        CallStartTime=${CallStartTime}
+        Set Suite Variable     ${GLOBAL_CALL_START_TIME}    ${call_start_time}
     END
     IF    '${CallStatus}' == 'SUCCESS'
-       Set To Dictionary    ${PAYLOADRINGING}    CallEndTime=${CallEndTime}
+        ${call_end_time}=    Get Current Time_CRM
+        Set To Dictionary    ${PAYLOADRINGING}        CallEndTime=${call_end_time}
+        Set To Dictionary    ${PAYLOADRINGING}   CallStartTime=${GLOBAL_CALL_START_TIME}
     END
     ${start_time}=    Get Time    epoch
-    Create Session    api_session    ${API_URL_FIN}    headers=&{HEADERS_FIN}    verify=False
-    ${response}=    Post Request    api_session    ${API_URL_FIN}    data=&{PAYLOADRINGING}
+    Create Session    api_session    ${API_URL_CTI}     headers=&{HEADERS_CTI}    verify=False
+    ${response}=    Post Request    api_session    ${API_URL_CTI}     data=&{PAYLOADRINGING}
     ${end_time}=    Get Time    epoch
     ${elapsed_time2}=    Subtract Time From Date    ${end_time}    ${start_time}    result_format=%S.%f
     Log To Console    Response: ${response} | Time taken: ${elapsed_time2} seconds
@@ -119,15 +125,15 @@ RPACallAPI_TRANSFER_BASECTI
     ...    ReasonCode=0
     ...    ReasonName=TRANSFER
     ${start_time}=    Get Time    epoch
-    Create Session    session_transfer    ${API_URL_FIN}    headers=&{HEADERS_FIN}    verify=False
-    ${response}=      Post Request        session_transfer    ${API_URL_FIN}    json=&{payload_transfer}
+    Create Session    session_transfer     ${API_URL_CTI}    headers=&{HEADERS_CTI}    verify=False
+    ${response}=      Post Request        session_transfer     ${API_URL_CTI}    json=&{payload_transfer}
     ${end_time}=      Get Time    epoch
     ${elapsed_time}=  Evaluate    ${end_time} - ${start_time}
     Log To Console    Transfer API Response Status: ${response.status_code}
     Log To Console    Transfer API Response Body: ${response.content}
     Log To Console    API Call Time Taken: ${elapsed_time}s
 
-    
+
 Random_number
     [Arguments]    ${min}    ${max}
     ${random_number}=    Evaluate    random.randint(${min}, ${max})
@@ -153,7 +159,7 @@ Generate_Random_Gender
     RETURN    ${Gender_}
 
 Get Current Time_CRM
-    ${current_time}=    Get Current Date    result_format=%d/%m/%Y, %H:%M:%S
+    ${current_time}=    Get Current Date    result_format=%Y-%m-%d %H:%M:%S
     RETURN    ${current_time}
 
 Click Random Element From Linking List
@@ -197,4 +203,34 @@ Try Clear Element Or Excute JavaScript_Xpath
         ...    ${xpath}
     END
 
+Hover And Click Dropdown By ID
+    [Arguments]    ${hover_locator}    ${dropdown_item_id}
 
+    RPA.Browser.Selenium.Mouse Over    ${hover_locator}
+
+    Sleep    1s  
+
+    ${locator}=    Set Variable    //li[@id="${dropdown_item_id}"]
+    RPA.Browser.Selenium.Wait Until Element Is Visible    //li[@id="${dropdown_item_id}"]    timeout=10s
+    RPA.Browser.Selenium.Click Element   //li[@id="${dropdown_item_id}"]
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${locator}    10s  
+    RPA.Browser.Selenium.Wait Until Element Is Enabled    ${locator}    10s 
+
+    RPA.Browser.Selenium.Scroll Element Into View    ${locator}
+
+    ${element}=    RPA.Browser.Selenium.Get WebElement    ${locator}
+
+    RPA.Browser.Selenium.Execute JavaScript     arguments[0].click();    ARGUMENTS    ${element}
+
+Clear Input Completely and Set New Value
+    [Arguments]    ${input_locator}    ${new_value}
+    
+
+    RPA.Browser.Selenium.Wait Until Element Is Visible    ${input_locator}    timeout=10s
+    RPA.Browser.Selenium.Wait Until Element Is Enabled    ${input_locator}    timeout=10s
+    
+    ${input_element}=    RPA.Browser.Selenium.Get WebElement    ${input_locator}
+    RPA.Browser.Selenium.Execute JavaScript    arguments[0].value = ''; arguments[0].dispatchEvent(new Event('input',{'bubbles':true}));    ARGUMENTS    ${input_element}
+    Sleep    0.2s    
+    RPA.Browser.Selenium.Execute JavaScript    arguments[0].value = arguments[1]; arguments[0].dispatchEvent(new Event('input',{'bubbles':true}));    ARGUMENTS    ${input_element}    ${new_value}
+    Sleep    0.2s   

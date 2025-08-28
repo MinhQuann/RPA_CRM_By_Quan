@@ -12,7 +12,7 @@ Library     BuiltIn
 ${ELEMENT_CLASS}        //div[contains(@class, 'ant-tabs-tab-active')]
 ${Component_Contact}    //label[@title="Mã người liên hệ"]
 # ${NewCustomerName_tabCall}    //div[@id='ucrm_callcenter_0' and contains(., 'New Customer')]
-${NewCustomerName_tabCall}    //span[@id='ucrm_callcenter_0'']
+${NewCustomerName_tabCall}    //span[@id='ucrm_callcenter_0']
 
 # Multi Detail Contact
 ${NewCustomerTab}       id:ucrm_callcenter_0
@@ -35,4 +35,4 @@ ${Description}          id:fld_contact_description_00000001_form_interaction
 ${FieldGender}          //*[@id="basic_fld_contact_gender_00000001"]
 ${FỉeldOtherPhone1}     fld_contact_other_phone_00000001_form_interaction
 ${FieldOtherPhone2}     fld_contact_other_phone2_00000001_form_interaction
-${SaveContact}          //*[@id="basic"]/div[4]/button[1]
+${SaveContact}          //button[.//span[normalize-space(text())="Lưu"]]

@@ -5,7 +5,7 @@ Resource    ../../../PageObject/Resource/Keywords/BaseApp_Keywords/LoginPage_Key
 Resource    ../../Data/Data.robot
 Resource    ../../Resource/Keywords/BaseApp_Keywords/SettingsCRM_Keywords.robot
 Resource    ../../Resource/Keywords/BaseApp_Keywords/CallCenter_Keywords.robot
-Suite Setup     Open Login CRM   https://lab.connect247.vn/ucrm-ver3/call-center    agent.3@testcdp2.com   12345678x@X   
+Suite Setup     Open Login CRM   https://lab.connect247.vn/ucrm-ver3/call-center    phanhung.demo@gmail.com   12345678x@X   
 Suite Teardown  RPA.Browser.Selenium.Close Browser
 
 
@@ -43,10 +43,10 @@ TC_003_Create new UCRM contact for inbound call when no records exist in UCRM an
 # TC_011_Manual synchronization of multiple available UCRM contacts with multiple CORE contacts
 #     [Documentation]    Many UCRM & Many CORE
 
-TC_012_Validate Transfer Call
-    [Documentation]    Scenario: Mở 2 trình duyệt, login 2 agent,
-    ...                gọi API tạo cuộc gọi user1, transfer sang user2,
-    ...                check trạng thái user2 nhận được cuộc gọi.
+# TC_012_Validate Transfer Call
+#     [Documentation]    Scenario: Mở 2 trình duyệt, login 2 agent,
+#     ...                gọi API tạo cuộc gọi user1, transfer sang user2,
+#     ...                check trạng thái user2 nhận được cuộc gọi.
     
         
 
